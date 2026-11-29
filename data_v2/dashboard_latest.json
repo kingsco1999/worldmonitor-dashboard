@@ -1,14 +1,14 @@
 {
  "bundle": {
-  "collected_at": "2026-11-29T04:51:19.584969+08:00",
-  "collected_at_hkt": "2026-11-29 04:51 HKT",
+  "collected_at": "2026-11-29T12:41:08.503626+08:00",
+  "collected_at_hkt": "2026-11-29 12:41 HKT",
   "sources_status": {
    "cnbc": "OK · 16 符號",
    "tencent_us": "OK · 6 隻美股（覆蓋 CNBC）",
    "fred": "FAIL",
    "sina_quotes": "OK · 5 品種（備援）",
    "forexfactory": "OK · 未來24h 0 個 High 事件",
-   "gdelt": "OK · 10 條"
+   "gdelt": "SKIP/FAIL（RSS 補頂）"
   },
   "quotes": {
    "VIX": {
@@ -96,7 +96,7 @@
     "low": 3651.08,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "1:35 AM EST",
+    "last_timedate": "4:50 PM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -195,16 +195,16 @@
     "symbol": "BTC.CM=",
     "key": "BTC",
     "name": "Bitcoin/USD Coin Metrics",
-    "last": 59258.9,
-    "change": -468.48,
-    "change_pct": -0.78,
-    "prev_close": 59727.38,
-    "open": 59750.63,
-    "high": 60197.0,
-    "low": 58896.4,
+    "last": 59263.51,
+    "change": 16.84,
+    "change_pct": 0.03,
+    "prev_close": 59246.67,
+    "open": 59257.56,
+    "high": 59401.5,
+    "low": 59080.8,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "3:51 PM EST",
+    "last_timedate": "11:41 PM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -404,7 +404,7 @@
     "low": 3651.08,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "1:35 AM EST",
+    "last_timedate": "4:50 PM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -503,16 +503,16 @@
     "symbol": "BTC.CM=",
     "key": "BTC",
     "name": "Bitcoin/USD Coin Metrics",
-    "last": 59258.9,
-    "change": -468.48,
-    "change_pct": -0.78,
-    "prev_close": 59727.38,
-    "open": 59750.63,
-    "high": 60197.0,
-    "low": 58896.4,
+    "last": 59263.51,
+    "change": 16.84,
+    "change_pct": 0.03,
+    "prev_close": 59246.67,
+    "open": 59257.56,
+    "high": 59401.5,
+    "low": 59080.8,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "3:51 PM EST",
+    "last_timedate": "11:41 PM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -764,7 +764,7 @@
      "time_hkt": "2026-11-25 08:30",
      "time_hm": "08:30",
      "date_label": "11/25",
-     "delta_hours": -92.4,
+     "delta_hours": -100.2,
      "forecast": "0.4%",
      "previous": "0.8%",
      "impact": "High",
@@ -776,7 +776,7 @@
      "time_hkt": "2026-11-25 08:30",
      "time_hm": "08:30",
      "date_label": "11/25",
-     "delta_hours": -92.4,
+     "delta_hours": -100.2,
      "forecast": "4.7%",
      "previous": "4.3%",
      "impact": "High",
@@ -788,7 +788,7 @@
      "time_hkt": "2026-11-25 08:30",
      "time_hm": "08:30",
      "date_label": "11/25",
-     "delta_hours": -92.4,
+     "delta_hours": -100.2,
      "forecast": "0.3%",
      "previous": "0.3%",
      "impact": "High",
@@ -800,7 +800,7 @@
      "time_hkt": "2026-11-25 21:30",
      "time_hm": "21:30",
      "date_label": "11/25",
-     "delta_hours": -79.4,
+     "delta_hours": -87.2,
      "forecast": "0.3%",
      "previous": "0.3%",
      "impact": "High",
@@ -812,7 +812,7 @@
      "time_hkt": "2026-11-25 21:30",
      "time_hm": "21:30",
      "date_label": "11/25",
-     "delta_hours": -79.4,
+     "delta_hours": -87.2,
      "forecast": "3.5%",
      "previous": "3.4%",
      "impact": "High",
@@ -820,10 +820,10 @@
     }
    ]
   },
-  "elapsed_sec": 247.6
+  "elapsed_sec": 240.1
  },
  "dash_data": {
-  "generated_iso": "2026-11-29T04:51:19.566518+08:00",
+  "generated_iso": "2026-11-29T12:41:08.475733+08:00",
   "date_str": "2026-11-29",
   "date_parts": {
    "y": 2026,
@@ -925,12 +925,12 @@
     "mkt_status": "POST_MKT"
    },
    "BTC": {
-    "last": 59258.9,
-    "change_pct": -0.78,
+    "last": 59263.51,
+    "change_pct": 0.03,
     "change_bp": null,
-    "prev_close": 59727.38,
-    "high": 60197.0,
-    "low": 58896.4,
+    "prev_close": 59246.67,
+    "high": 59401.5,
+    "low": 59080.8,
     "mkt_status": "REG_MKT"
    },
    "VEEV": {
@@ -1028,8 +1028,8 @@
      "key": "BTC",
      "label": "比特幣",
      "weight": 15,
-     "value": 59258.9,
-     "chg": -0.78,
+     "value": 59263.51,
+     "chg": 0.03,
      "chg_unit": "%",
      "score": 5,
      "note": "BTC ±1% 以內，橫行"
@@ -1071,72 +1071,6 @@
   "events": [
    {
     "id": 0,
-    "etype": "E2",
-    "etype_name": "霍爾木茲/海灣航道封鎖",
-    "color": "#ff4d6d",
-    "cls": "red",
-    "card_cls": "sw",
-    "flag": [
-     "🦢 BLACK SWAN",
-     "sw"
-    ],
-    "severity": "high",
-    "lat": 26.6,
-    "lng": 56.3,
-    "name": "霍爾木茲海峽",
-    "title": "🔴 霍爾木茲海峽 · 霍爾木茲/海灣航道封鎖",
-    "loc": "📍 霍爾木茲海峽",
-    "time": "11/28 10:30 HKT · GDELT/aninews.in",
-    "headline": "Breaking through enemy blockade is underway : Iran Navy chief dismisses US blockade in Str",
-    "chain": [
-     "霍爾木茲通行受阻 → 全球約 20% 石油海運受威脅",
-     "供應休克 → 油價↑↑、航運保險費飆升",
-     "滯脹交易 → 新興市場貨幣貶、風險資產跌"
-    ],
-    "if_then": "如果 海峽 48h 內未恢復通行，就 WTI 見 $90 並帶動金銀破位，收緊風險倉",
-    "assets": [
-     [
-      "🛢️",
-      "WTI 原油",
-      "↑↑",
-      "g"
-     ],
-     [
-      "⛽",
-      "天然氣",
-      "↑↑",
-      "g"
-     ],
-     [
-      "🚢",
-      "航運",
-      "↑↑",
-      "g"
-     ],
-     [
-      "🥇",
-      "黃金 XAU",
-      "↑",
-      "g"
-     ],
-     [
-      "💵",
-      "美元 DXY",
-      "↑",
-      "g"
-     ],
-     [
-      "📈",
-      "美債 10Y",
-      "↑",
-      "g"
-     ]
-    ],
-    "source": "GDELT/aninews.in",
-    "url": "https://aninews.in/news/world/middle-east/breaking-through-enemy-blockade-is-underway-iran-navy-chief-dismisses-us-blockade-in-strait-of-hormuz20261128042046/"
-   },
-   {
-    "id": 1,
     "etype": "E10",
     "etype_name": "衰退型數據爆冷",
     "color": "#ff4d6d",
@@ -1202,6 +1136,72 @@
     "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html"
    },
    {
+    "id": 1,
+    "etype": "E2",
+    "etype_name": "霍爾木茲/海灣航道封鎖",
+    "color": "#ff4d6d",
+    "cls": "red",
+    "card_cls": "sw",
+    "flag": [
+     "🦢 BLACK SWAN",
+     "sw"
+    ],
+    "severity": "high",
+    "lat": 26.6,
+    "lng": 56.3,
+    "name": "霍爾木茲海峽",
+    "title": "🔴 霍爾木茲海峽 · 霍爾木茲/海灣航道封鎖",
+    "loc": "📍 霍爾木茲海峽",
+    "time": "11/28 22:06 HKT · CNBC",
+    "headline": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+    "chain": [
+     "霍爾木茲通行受阻 → 全球約 20% 石油海運受威脅",
+     "供應休克 → 油價↑↑、航運保險費飆升",
+     "滯脹交易 → 新興市場貨幣貶、風險資產跌"
+    ],
+    "if_then": "如果 海峽 48h 內未恢復通行，就 WTI 見 $90 並帶動金銀破位，收緊風險倉",
+    "assets": [
+     [
+      "🛢️",
+      "WTI 原油",
+      "↑↑",
+      "g"
+     ],
+     [
+      "⛽",
+      "天然氣",
+      "↑↑",
+      "g"
+     ],
+     [
+      "🚢",
+      "航運",
+      "↑↑",
+      "g"
+     ],
+     [
+      "🥇",
+      "黃金 XAU",
+      "↑",
+      "g"
+     ],
+     [
+      "💵",
+      "美元 DXY",
+      "↑",
+      "g"
+     ],
+     [
+      "📈",
+      "美債 10Y",
+      "↑",
+      "g"
+     ]
+    ],
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html"
+   },
+   {
     "id": 2,
     "etype": "E3",
     "etype_name": "紅海/蘇伊士航道中斷",
@@ -1213,13 +1213,13 @@
      "hot"
     ],
     "severity": "med",
-    "lat": 26.6,
-    "lng": 56.3,
-    "name": "霍爾木茲海峽",
-    "title": "🟠 霍爾木茲海峽 · 紅海/蘇伊士航道中斷",
-    "loc": "📍 霍爾木茲海峽",
-    "time": "11/27 20:30 HKT · OilPrice",
-    "headline": "The Next Hormuz?",
+    "lat": 14.7,
+    "lng": 42.5,
+    "name": "紅海 · 曼德海峽",
+    "title": "🟠 紅海 · 曼德海峽 · 紅海/蘇伊士航道中斷",
+    "loc": "📍 紅海 · 曼德海峽",
+    "time": "11/28 01:04 HKT · OilPrice",
+    "headline": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
     "chain": [
      "紅海船隻遇襲 → 航運繞道好望角（+10-14 日）",
      "集裝箱運價攀升 → 供應鏈成本轉嫁",
@@ -1241,7 +1241,7 @@
      ]
     ],
     "source": "OilPrice",
-    "url": "https://oilprice.com/Energy/Energy-General/The-Next-Hormuz.html"
+    "url": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html"
    },
    {
     "id": 3,
@@ -1260,8 +1260,8 @@
     "name": "中東 · 伊朗/以色列",
     "title": "🟠 中東 · 伊朗/以色列 · 中東武裝衝突升級",
     "loc": "📍 中東 · 伊朗/以色列",
-    "time": "11/29 04:07 HKT · 新浪7x24",
-    "headline": "伊朗一名高级军官：伊朗正规军在与美国和以色列为期40天的战争中损失了108名地面部队人员，另有112人受伤。",
+    "time": "11/29 11:37 HKT · 新浪7x24",
+    "headline": "以媒：阿拉伯裔政党领导人“承认哈马斯是恐怖组织”",
     "chain": [
      "中東交火升級 → 原油供應中斷風險定價",
      "油價急升 → 通脹預期升溫、美債息升",
@@ -1307,136 +1307,76 @@
      ]
     ],
     "source": "新浪7x24",
-    "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkaisqu8972534.d.html"
+    "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinr3935357.d.html"
    },
    {
     "id": 4,
-    "etype": "E3",
-    "etype_name": "紅海/蘇伊士航道中斷",
-    "color": "#ffb020",
-    "cls": "amber",
-    "card_cls": "hot",
+    "etype": "E12",
+    "etype_name": "停火/地緣降級",
+    "color": "#2dd4ff",
+    "cls": "cyan",
+    "card_cls": "cb",
     "flag": [
-     "⚡ SIGNAL EVENT",
-     "hot"
+     "🏛️ WATCH",
+     "cb"
     ],
-    "severity": "med",
-    "lat": 14.7,
-    "lng": 42.5,
-    "name": "紅海 · 曼德海峽",
-    "title": "🟠 紅海 · 曼德海峽 · 紅海/蘇伊士航道中斷",
-    "loc": "📍 紅海 · 曼德海峽",
-    "time": "11/29 04:23 HKT · 新浪7x24",
-    "headline": "沙特领导的联军：将对胡塞武装针对平民的每一次袭击作出回应，并依据国际人道法及其规则开展行动。",
+    "severity": "ref",
+    "lat": 50.5,
+    "lng": 30.5,
+    "name": "烏克蘭 · 基輔",
+    "title": "🔵 烏克蘭 · 基輔 · 停火/地緣降級",
+    "loc": "📍 烏克蘭 · 基輔",
+    "time": "11/27 23:00 HKT · OilPrice",
+    "headline": "Trump Urges Putin to End Aggression as Europe Braces for U.S. Military Cuts",
     "chain": [
-     "紅海船隻遇襲 → 航運繞道好望角（+10-14 日）",
-     "集裝箱運價攀升 → 供應鏈成本轉嫁",
-     "原油影響溫和，主要衝擊航運同零售"
+     "停火/地緣降級 → 避險溢價回吐",
+     "油金回落、航運風險降",
+     "風險資產反彈、BTC 回升"
     ],
-    "if_then": "如果 繞道持續逾兩週，就 航運股續強、零售成本壓力浮現，TEX 留意出貨指引",
-    "assets": [
-     [
-      "🛢️",
-      "WTI 原油",
-      "↑",
-      "g"
-     ],
-     [
-      "🚢",
-      "航運",
-      "↑",
-      "g"
-     ]
-    ],
-    "source": "新浪7x24",
-    "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkaisqp0209831.d.html"
-   },
-   {
-    "id": 5,
-    "etype": "E7",
-    "etype_name": "出口管制/金融制裁",
-    "color": "#ffb020",
-    "cls": "amber",
-    "card_cls": "hot",
-    "flag": [
-     "⚡ SIGNAL EVENT",
-     "hot"
-    ],
-    "severity": "med",
-    "lat": 38.9,
-    "lng": -77.0,
-    "name": "華盛頓 · 聯儲局",
-    "title": "🟠 華盛頓 · 聯儲局 · 出口管制/金融制裁",
-    "loc": "📍 華盛頓 · 聯儲局",
-    "time": "11/29 04:35 HKT · 新浪7x24",
-    "headline": "阿根廷政府表示，将对另外五家实体实施制裁，因其持有福克兰群岛石油公司的股份。",
-    "chain": [
-     "出口管制/金融制裁 → 被制裁板塊↓↓",
-     "國產替代受惠；貨幣體系受動搖",
-     "黃金中長線受惠（儲備多元化）"
-    ],
-    "if_then": "如果 制裁名單擴大，就 被制裁板塊急跌、國產替代受惠，金中長線受惠",
+    "if_then": "如果 停火破裂再升級，就 強度升一級，避險交易重啟",
     "assets": [
      [
       "🥇",
       "黃金 XAU",
-      "↑",
-      "g"
+      "↓",
+      "r"
      ],
      [
-      "💵",
-      "美元 DXY",
-      "↑",
-      "g"
+      "🛢️",
+      "WTI 原油",
+      "↓",
+      "r"
+     ],
+     [
+      "⛽",
+      "天然氣",
+      "↓",
+      "r"
      ],
      [
       "😱",
       "VIX 恐慌",
+      "↓",
+      "r"
+     ],
+     [
+      "🇺🇸",
+      "美股",
       "↑",
       "g"
      ],
      [
       "🇭🇰",
       "港股",
-      "↓",
-      "r"
-     ],
-     [
-      "💾",
-      "半導體",
-      "↓",
-      "r"
+      "↑",
+      "g"
      ]
     ],
-    "source": "新浪7x24",
-    "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkaisqu4535093.d.html"
+    "source": "OilPrice",
+    "url": "https://oilprice.com/Geopolitics/Europe/Trump-Urges-Putin-to-End-Aggression-as-Europe-Braces-for-US-Military-Cuts.html"
    }
   ],
   "arcs": [
-   {
-    "startLat": 26.6,
-    "startLng": 56.3,
-    "endLat": 35.7,
-    "endLng": 139.7,
-    "color": "#ff4d6d",
-    "etype": "E2"
-   },
-   {
-    "startLat": 26.6,
-    "startLng": 56.3,
-    "endLat": 1.35,
-    "endLng": 103.8,
-    "color": "#ff4d6d",
-    "etype": "E2"
-   },
-   {
-    "startLat": 26.6,
-    "startLng": 56.3,
-    "endLat": 50.1,
-    "endLng": 8.7,
-    "color": "#ff4d6d",
-    "etype": "E2"
-   },
    {
     "startLat": 38.9,
     "startLng": -77.0,
@@ -1464,8 +1404,40 @@
    {
     "startLat": 26.6,
     "startLng": 56.3,
+    "endLat": 35.7,
+    "endLng": 139.7,
+    "color": "#ff4d6d",
+    "etype": "E2"
+   },
+   {
+    "startLat": 26.6,
+    "startLng": 56.3,
+    "endLat": 1.35,
+    "endLng": 103.8,
+    "color": "#ff4d6d",
+    "etype": "E2"
+   },
+   {
+    "startLat": 26.6,
+    "startLng": 56.3,
+    "endLat": 50.1,
+    "endLng": 8.7,
+    "color": "#ff4d6d",
+    "etype": "E2"
+   },
+   {
+    "startLat": 14.7,
+    "startLng": 42.5,
     "endLat": 51.5,
     "endLng": -0.1,
+    "color": "#ffb020",
+    "etype": "E3"
+   },
+   {
+    "startLat": 14.7,
+    "startLng": 42.5,
+    "endLat": 1.35,
+    "endLng": 103.8,
     "color": "#ffb020",
     "etype": "E3"
    },
@@ -1502,28 +1474,20 @@
     "etype": "E1"
    },
    {
-    "startLat": 14.7,
-    "startLng": 42.5,
+    "startLat": 50.5,
+    "startLng": 30.5,
     "endLat": 51.5,
     "endLng": -0.1,
-    "color": "#ffb020",
-    "etype": "E3"
+    "color": "#2dd4ff",
+    "etype": "E12"
    },
    {
-    "startLat": 14.7,
-    "startLng": 42.5,
-    "endLat": 1.35,
-    "endLng": 103.8,
-    "color": "#ffb020",
-    "etype": "E3"
-   },
-   {
-    "startLat": 38.9,
-    "startLng": -77.0,
-    "endLat": 22.3,
-    "endLng": 114.2,
-    "color": "#ffb020",
-    "etype": "E7"
+    "startLat": 50.5,
+    "startLng": 30.5,
+    "endLat": 40.7,
+    "endLng": -74.0,
+    "color": "#2dd4ff",
+    "etype": "E12"
    }
   ],
   "calendar": {
@@ -1536,7 +1500,7 @@
      "time_hkt": "2026-11-25 08:30",
      "time_hm": "08:30",
      "date_label": "11/25",
-     "delta_hours": -92.4,
+     "delta_hours": -100.2,
      "forecast": "0.4%",
      "previous": "0.8%",
      "impact": "High",
@@ -1548,7 +1512,7 @@
      "time_hkt": "2026-11-25 08:30",
      "time_hm": "08:30",
      "date_label": "11/25",
-     "delta_hours": -92.4,
+     "delta_hours": -100.2,
      "forecast": "4.7%",
      "previous": "4.3%",
      "impact": "High",
@@ -1560,7 +1524,7 @@
      "time_hkt": "2026-11-25 08:30",
      "time_hm": "08:30",
      "date_label": "11/25",
-     "delta_hours": -92.4,
+     "delta_hours": -100.2,
      "forecast": "0.3%",
      "previous": "0.3%",
      "impact": "High",
@@ -1572,7 +1536,7 @@
      "time_hkt": "2026-11-25 21:30",
      "time_hm": "21:30",
      "date_label": "11/25",
-     "delta_hours": -79.4,
+     "delta_hours": -87.2,
      "forecast": "0.3%",
      "previous": "0.3%",
      "impact": "High",
@@ -1584,7 +1548,7 @@
      "time_hkt": "2026-11-25 21:30",
      "time_hm": "21:30",
      "date_label": "11/25",
-     "delta_hours": -79.4,
+     "delta_hours": -87.2,
      "forecast": "3.5%",
      "previous": "3.4%",
      "impact": "High",
@@ -1753,12 +1717,12 @@
   "brief": [
    {
     "cat": "risk",
-    "txt": "霍爾木茲海峽霍爾木茲/海灣航道封鎖：Breaking through enemy blockade is under",
-    "ifthen": "如果 海峽 48h 內未恢復通行，就 WTI 見 $90 並帶動金銀破位，收緊風險倉",
+    "txt": "華盛頓 · 聯儲局衰退型數據爆冷：The S&P 500 is in a correction. Bear mar",
+    "ifthen": "如果 數據連續爆冷，就 衰退交易主導：油跌、美債升、UHS 等防禦相對抗跌",
     "tags": [
-     "🛢️ 原油 ↑↑",
-     "⛽天然氣 ↑↑",
-     "🚢航運 ↑↑"
+     "🛢️ 原油 ↓↓",
+     "📈10Y ↓↓",
+     "🥇XAU ↑"
     ],
     "no": "BRIEF // 01",
     "color": "#ff4d6d",
@@ -1815,14 +1779,6 @@
   ],
   "feed": [
    {
-    "time_hm": "11/27 20:30",
-    "source": "OilPrice",
-    "title": "The Next Hormuz?",
-    "url": "https://oilprice.com/Energy/Energy-General/The-Next-Hormuz.html",
-    "theme": "geo",
-    "is_event": true
-   },
-   {
     "time_hm": "11/27 21:21",
     "source": "CNBC",
     "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
@@ -1831,35 +1787,35 @@
     "is_event": true
    },
    {
-    "time_hm": "11/28 10:30",
-    "source": "GDELT/aninews.",
-    "title": "Breaking through enemy blockade is underway : Iran Navy chief dismisses US blockade in Strait of Hormuz",
-    "url": "https://aninews.in/news/world/middle-east/breaking-through-enemy-blockade-is-underway-iran-navy-chief-dismisses-us-blockade-in-strait-of-hormuz20261128042046/",
-    "theme": "geo",
-    "is_event": true
-   },
-   {
-    "time_hm": "11/29 04:07",
-    "source": "新浪7x24",
-    "title": "伊朗一名高级军官：伊朗正规军在与美国和以色列为期40天的战争中损失了108名地面部队人员，另有112人受伤。",
-    "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkaisqu8972534.d.html",
-    "theme": "geo",
-    "is_event": true
-   },
-   {
-    "time_hm": "11/29 04:23",
-    "source": "新浪7x24",
-    "title": "沙特领导的联军：将对胡塞武装针对平民的每一次袭击作出回应，并依据国际人道法及其规则开展行动。",
-    "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkaisqp0209831.d.html",
+    "time_hm": "11/27 23:00",
+    "source": "OilPrice",
+    "title": "Trump Urges Putin to End Aggression as Europe Braces for U.S. Military Cuts",
+    "url": "https://oilprice.com/Geopolitics/Europe/Trump-Urges-Putin-to-End-Aggression-as-Europe-Braces-for-US-Military-Cuts.html",
     "theme": "stock",
     "is_event": true
    },
    {
-    "time_hm": "11/29 04:35",
-    "source": "新浪7x24",
-    "title": "阿根廷政府表示，将对另外五家实体实施制裁，因其持有福克兰群岛石油公司的股份。",
-    "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkaisqu4535093.d.html",
+    "time_hm": "11/28 01:04",
+    "source": "OilPrice",
+    "title": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
+    "url": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html",
     "theme": "oil",
+    "is_event": true
+   },
+   {
+    "time_hm": "11/28 22:06",
+    "source": "CNBC",
+    "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+    "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+    "theme": "geo",
+    "is_event": true
+   },
+   {
+    "time_hm": "11/29 11:37",
+    "source": "新浪7x24",
+    "title": "以媒：阿拉伯裔政党领导人“承认哈马斯是恐怖组织”",
+    "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinr3935357.d.html",
+    "theme": "stock",
     "is_event": true
    },
    {
@@ -2133,6 +2089,14 @@
     "url": "https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html",
     "theme": "macro",
     "is_event": false
+   },
+   {
+    "time_hm": "11/11 20:27",
+    "source": "CNBC Economy",
+    "title": "Consumers are showing signs of strain even as they keep spending, CNBC/NRF Retail Monitor shows",
+    "url": "https://www.cnbc.com/2026/11/11/october-retail-sales-cnbc-nrf-2026.html",
+    "theme": "stock",
+    "is_event": false
    }
   ],
   "sources_status": {
@@ -2141,21 +2105,21 @@
    "fred": "FAIL",
    "sina_quotes": "OK · 5 品種（備援）",
    "forexfactory": "OK · 未來24h 0 個 High 事件",
-   "gdelt": "OK · 10 條"
+   "gdelt": "SKIP/FAIL（RSS 補頂）"
   },
   "event_counts": {
-   "E1": 7,
-   "E2": 7,
-   "E3": 12,
+   "E1": 3,
+   "E2": 1,
+   "E3": 1,
    "E4": 0,
    "E5": 0,
    "E6": 0,
-   "E7": 2,
+   "E7": 0,
    "E8": 0,
    "E9": 0,
    "E10": 1,
    "E11": 0,
-   "E12": 4
+   "E12": 1
   },
   "market_corr": {
    "generated": "2026-09-03 04:39 HKT",
