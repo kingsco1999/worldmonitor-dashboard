@@ -1,7 +1,7 @@
 {
  "bundle": {
-  "collected_at": "2026-12-12T21:00:32.052359+08:00",
-  "collected_at_hkt": "2026-12-12 21:00 HKT",
+  "collected_at": "2026-12-13T13:10:06.441655+08:00",
+  "collected_at_hkt": "2026-12-13 13:10 HKT",
   "sources_status": {
    "cnbc": "OK · 16 符號",
    "tencent_us": "OK · 6 隻美股（覆蓋 CNBC）",
@@ -96,7 +96,7 @@
     "low": 3729.54,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "1:46 AM EST",
+    "last_timedate": "12/12/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -109,7 +109,7 @@
     "change": 0.0042,
     "change_pct": 0.01,
     "prev_close": 43.7784,
-    "open": 43.7782,
+    "open": 0.0,
     "high": 0.0,
     "low": 0.0,
     "real_time": true,
@@ -132,7 +132,7 @@
     "low": 3662.3,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "6:40 PM EST",
+    "last_timedate": "12/12/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -150,7 +150,7 @@
     "low": 75.68,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "6:40 PM EST",
+    "last_timedate": "12/12/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -168,7 +168,7 @@
     "low": 42.505,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "6:40 PM EST",
+    "last_timedate": "12/12/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -195,16 +195,16 @@
     "symbol": "BTC.CM=",
     "key": "BTC",
     "name": "Bitcoin/USD Coin Metrics",
-    "last": 47746.0,
-    "change": 1224.65,
-    "change_pct": 2.63,
-    "prev_close": 46521.35,
-    "open": 46487.07,
-    "high": 47829.14,
-    "low": 46382.09,
+    "last": 48399.58,
+    "change": 608.16,
+    "change_pct": 1.27,
+    "prev_close": 47791.42,
+    "open": 47809.95,
+    "high": 48682.0,
+    "low": 47398.43,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "8:00 AM EST",
+    "last_timedate": "12:10 AM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -404,7 +404,7 @@
     "low": 3729.54,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "1:46 AM EST",
+    "last_timedate": "12/12/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -417,7 +417,7 @@
     "change": 0.0042,
     "change_pct": 0.01,
     "prev_close": 43.7784,
-    "open": 43.7782,
+    "open": 0.0,
     "high": 0.0,
     "low": 0.0,
     "real_time": true,
@@ -440,7 +440,7 @@
     "low": 3662.3,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "6:40 PM EST",
+    "last_timedate": "12/12/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -458,7 +458,7 @@
     "low": 75.68,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "6:40 PM EST",
+    "last_timedate": "12/12/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -476,7 +476,7 @@
     "low": 42.505,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "6:40 PM EST",
+    "last_timedate": "12/12/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -503,16 +503,16 @@
     "symbol": "BTC.CM=",
     "key": "BTC",
     "name": "Bitcoin/USD Coin Metrics",
-    "last": 47746.0,
-    "change": 1224.65,
-    "change_pct": 2.63,
-    "prev_close": 46521.35,
-    "open": 46487.07,
-    "high": 47829.14,
-    "low": 46382.09,
+    "last": 48399.58,
+    "change": 608.16,
+    "change_pct": 1.27,
+    "prev_close": 47791.42,
+    "open": 47809.95,
+    "high": 48682.0,
+    "low": 47398.43,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "8:00 AM EST",
+    "last_timedate": "12:10 AM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -764,7 +764,7 @@
      "time_hkt": "2026-12-07 21:30",
      "time_hm": "21:30",
      "date_label": "12/07",
-     "delta_hours": -119.5,
+     "delta_hours": -135.7,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -776,7 +776,7 @@
      "time_hkt": "2026-12-08 11:30",
      "time_hm": "11:30",
      "date_label": "12/08",
-     "delta_hours": -105.5,
+     "delta_hours": -121.7,
      "forecast": "4.85%",
      "previous": "4.85%",
      "impact": "High",
@@ -788,7 +788,7 @@
      "time_hkt": "2026-12-08 11:30",
      "time_hm": "11:30",
      "date_label": "12/08",
-     "delta_hours": -105.5,
+     "delta_hours": -121.7,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -800,7 +800,7 @@
      "time_hkt": "2026-12-08 12:30",
      "time_hm": "12:30",
      "date_label": "12/08",
-     "delta_hours": -104.5,
+     "delta_hours": -120.7,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -812,7 +812,7 @@
      "time_hkt": "2026-12-09 09:00",
      "time_hm": "09:00",
      "date_label": "12/09",
-     "delta_hours": -84.0,
+     "delta_hours": -100.2,
      "forecast": "3.00%",
      "previous": "2.75%",
      "impact": "High",
@@ -824,7 +824,7 @@
      "time_hkt": "2026-12-09 09:00",
      "time_hm": "09:00",
      "date_label": "12/09",
-     "delta_hours": -84.0,
+     "delta_hours": -100.2,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -836,7 +836,7 @@
      "time_hkt": "2026-12-09 09:00",
      "time_hm": "09:00",
      "date_label": "12/09",
-     "delta_hours": -84.0,
+     "delta_hours": -100.2,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -848,7 +848,7 @@
      "time_hkt": "2026-12-09 10:00",
      "time_hm": "10:00",
      "date_label": "12/09",
-     "delta_hours": -83.0,
+     "delta_hours": -99.2,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -860,7 +860,7 @@
      "time_hkt": "2026-12-09 22:45",
      "time_hm": "22:45",
      "date_label": "12/09",
-     "delta_hours": -70.3,
+     "delta_hours": -86.4,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -872,7 +872,7 @@
      "time_hkt": "2026-12-09 22:45",
      "time_hm": "22:45",
      "date_label": "12/09",
-     "delta_hours": -70.3,
+     "delta_hours": -86.4,
      "forecast": "2.75%",
      "previous": "2.50%",
      "impact": "High",
@@ -884,7 +884,7 @@
      "time_hkt": "2026-12-09 23:30",
      "time_hm": "23:30",
      "date_label": "12/09",
-     "delta_hours": -69.5,
+     "delta_hours": -85.7,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -896,7 +896,7 @@
      "time_hkt": "2026-12-10 03:00",
      "time_hm": "03:00",
      "date_label": "12/10",
-     "delta_hours": -66.0,
+     "delta_hours": -82.2,
      "forecast": "4.25%",
      "previous": "4.00%",
      "impact": "High",
@@ -908,7 +908,7 @@
      "time_hkt": "2026-12-10 03:00",
      "time_hm": "03:00",
      "date_label": "12/10",
-     "delta_hours": -66.0,
+     "delta_hours": -82.2,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -920,7 +920,7 @@
      "time_hkt": "2026-12-10 03:00",
      "time_hm": "03:00",
      "date_label": "12/10",
-     "delta_hours": -66.0,
+     "delta_hours": -82.2,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -932,7 +932,7 @@
      "time_hkt": "2026-12-10 03:30",
      "time_hm": "03:30",
      "date_label": "12/10",
-     "delta_hours": -65.5,
+     "delta_hours": -81.7,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -944,7 +944,7 @@
      "time_hkt": "2026-12-10 16:30",
      "time_hm": "16:30",
      "date_label": "12/10",
-     "delta_hours": -52.5,
+     "delta_hours": -68.7,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -956,7 +956,7 @@
      "time_hkt": "2026-12-10 16:30",
      "time_hm": "16:30",
      "date_label": "12/10",
-     "delta_hours": -52.5,
+     "delta_hours": -68.7,
      "forecast": "0.00%",
      "previous": "0.00%",
      "impact": "High",
@@ -968,7 +968,7 @@
      "time_hkt": "2026-12-10 17:00",
      "time_hm": "17:00",
      "date_label": "12/10",
-     "delta_hours": -52.0,
+     "delta_hours": -68.2,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -980,7 +980,7 @@
      "time_hkt": "2026-12-10 21:30",
      "time_hm": "21:30",
      "date_label": "12/10",
-     "delta_hours": -47.5,
+     "delta_hours": -63.7,
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -992,7 +992,7 @@
      "time_hkt": "2026-12-10 21:30",
      "time_hm": "21:30",
      "date_label": "12/10",
-     "delta_hours": -47.5,
+     "delta_hours": -63.7,
      "forecast": "2.9%",
      "previous": "2.6%",
      "impact": "High",
@@ -1004,7 +1004,7 @@
      "time_hkt": "2026-12-10 21:30",
      "time_hm": "21:30",
      "date_label": "12/10",
-     "delta_hours": -47.5,
+     "delta_hours": -63.7,
      "forecast": "-0.1%",
      "previous": "0.4%",
      "impact": "High",
@@ -1016,7 +1016,7 @@
      "time_hkt": "2026-12-10 21:30",
      "time_hm": "21:30",
      "date_label": "12/10",
-     "delta_hours": -47.5,
+     "delta_hours": -63.7,
      "forecast": "3.7%",
      "previous": "3.7%",
      "impact": "High",
@@ -1028,7 +1028,7 @@
      "time_hkt": "2026-12-11 15:00",
      "time_hm": "15:00",
      "date_label": "12/11",
-     "delta_hours": -30.0,
+     "delta_hours": -46.2,
      "forecast": "0.1%",
      "previous": "0.2%",
      "impact": "High",
@@ -1036,17 +1036,17 @@
     }
    ]
   },
-  "elapsed_sec": 248.6
+  "elapsed_sec": 244.2
  },
  "dash_data": {
-  "generated_iso": "2026-12-12T21:00:31.946909+08:00",
-  "date_str": "2026-12-12",
+  "generated_iso": "2026-12-13T13:10:06.408848+08:00",
+  "date_str": "2026-12-13",
   "date_parts": {
    "y": 2026,
    "m": 12,
-   "d": 12
+   "d": 13
   },
-  "weekday": "星期六",
+  "weekday": "星期日",
   "edition": "evening",
   "edition_label": "晚間版",
   "quotes": {
@@ -1141,12 +1141,12 @@
     "mkt_status": "POST_MKT"
    },
    "BTC": {
-    "last": 47746.0,
-    "change_pct": 2.63,
+    "last": 48399.58,
+    "change_pct": 1.27,
     "change_bp": null,
-    "prev_close": 46521.35,
-    "high": 47829.14,
-    "low": 46382.09,
+    "prev_close": 47791.42,
+    "high": 48682.0,
+    "low": 47398.43,
     "mkt_status": "REG_MKT"
    },
    "VEEV": {
@@ -1244,8 +1244,8 @@
      "key": "BTC",
      "label": "比特幣",
      "weight": 15,
-     "value": 47746.0,
-     "chg": 2.63,
+     "value": 48399.58,
+     "chg": 1.27,
      "chg_unit": "%",
      "score": 0,
      "note": "BTC 單日漲 >1%，高 beta 風險偏好強"
@@ -1287,72 +1287,6 @@
   "events": [
    {
     "id": 0,
-    "etype": "E5",
-    "etype_name": "俄烏戰事升級",
-    "color": "#ff4d6d",
-    "cls": "red",
-    "card_cls": "sw",
-    "flag": [
-     "🦢 BLACK SWAN",
-     "sw"
-    ],
-    "severity": "high",
-    "lat": 50.5,
-    "lng": 30.5,
-    "name": "烏克蘭 · 基輔",
-    "title": "🔴 烏克蘭 · 基輔 · 俄烏戰事升級",
-    "loc": "📍 烏克蘭 · 基輔",
-    "time": "12/11 23:00 HKT · OilPrice",
-    "headline": "5. Russia’s Military Maps Paint a Misleading Picture of the Ukraine War",
-    "chain": [
-     "俄烏戰事升級 → 歐洲天然氣/糧食通道受擾",
-     "TTF 天然氣↑↑、小麥供應憂慮",
-     "核威脅言論 → 黃金避險需求升"
-    ],
-    "if_then": "如果 斷供或核威脅升級，就 天然氣/金價急升，歐洲資產避險",
-    "assets": [
-     [
-      "⛽",
-      "天然氣",
-      "↑↑",
-      "g"
-     ],
-     [
-      "🥇",
-      "黃金 XAU",
-      "↑",
-      "g"
-     ],
-     [
-      "🛢️",
-      "WTI 原油",
-      "↑",
-      "g"
-     ],
-     [
-      "💵",
-      "美元 DXY",
-      "↑",
-      "g"
-     ],
-     [
-      "😱",
-      "VIX 恐慌",
-      "↑",
-      "g"
-     ],
-     [
-      "🇺🇸",
-      "美股",
-      "↓",
-      "r"
-     ]
-    ],
-    "source": "OilPrice",
-    "url": "https://oilprice.com/Geopolitics/Europe/5-Russias-Military-Maps-Paint-a-Misleading-Picture-of-the-Ukraine-War.html"
-   },
-   {
-    "id": 1,
     "etype": "E2",
     "etype_name": "霍爾木茲/海灣航道封鎖",
     "color": "#ff4d6d",
@@ -1418,115 +1352,7 @@
     "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
    },
    {
-    "id": 2,
-    "etype": "E8",
-    "etype_name": "央行意外鷹派（加息/縮表）",
-    "color": "#ffb020",
-    "cls": "amber",
-    "card_cls": "hot",
-    "flag": [
-     "⚡ SIGNAL EVENT",
-     "hot"
-    ],
-    "severity": "med",
-    "lat": 38.9,
-    "lng": -77.0,
-    "name": "華盛頓 · 聯儲局",
-    "title": "🟠 華盛頓 · 聯儲局 · 央行意外鷹派（加息/縮表）",
-    "loc": "📍 華盛頓 · 聯儲局",
-    "time": "12/11 01:30 HKT · CoinTelegraph",
-    "headline": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
-    "chain": [
-     "央行意外鷹派（加息/縮表）→ 實際利率升",
-     "金/成長股估值受壓、美元走強",
-     "⚠️ 日央行加息可觸發套息拆倉跨市場連鎖急跌"
-    ],
-    "if_then": "如果 鷹派落地，就 金/成長股受壓、美元強；留意日央行加息引發拆倉",
-    "assets": [
-     [
-      "📈",
-      "美債 10Y",
-      "↑↑",
-      "g"
-     ],
-     [
-      "💾",
-      "半導體",
-      "↓↓",
-      "r"
-     ],
-     [
-      "🥇",
-      "黃金 XAU",
-      "↓",
-      "r"
-     ],
-     [
-      "🥈",
-      "白銀 XAG",
-      "↓",
-      "r"
-     ],
-     [
-      "💵",
-      "美元 DXY",
-      "↑",
-      "g"
-     ],
-     [
-      "😱",
-      "VIX 恐慌",
-      "↑",
-      "g"
-     ]
-    ],
-    "source": "CoinTelegraph",
-    "url": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-   },
-   {
-    "id": 3,
-    "etype": "E3",
-    "etype_name": "紅海/蘇伊士航道中斷",
-    "color": "#ffb020",
-    "cls": "amber",
-    "card_cls": "hot",
-    "flag": [
-     "⚡ SIGNAL EVENT",
-     "hot"
-    ],
-    "severity": "med",
-    "lat": 14.7,
-    "lng": 42.5,
-    "name": "紅海 · 曼德海峽",
-    "title": "🟠 紅海 · 曼德海峽 · 紅海/蘇伊士航道中斷",
-    "loc": "📍 紅海 · 曼德海峽",
-    "time": "12/12 18:50 HKT · 新浪7x24",
-    "headline": "胡塞武装称沙特主导联军空袭也门萨达 已致55人死亡",
-    "chain": [
-     "紅海船隻遇襲 → 航運繞道好望角（+10-14 日）",
-     "集裝箱運價攀升 → 供應鏈成本轉嫁",
-     "原油影響溫和，主要衝擊航運同零售"
-    ],
-    "if_then": "如果 繞道持續逾兩週，就 航運股續強、零售成本壓力浮現，TEX 留意出貨指引",
-    "assets": [
-     [
-      "🛢️",
-      "WTI 原油",
-      "↑",
-      "g"
-     ],
-     [
-      "🚢",
-      "航運",
-      "↑",
-      "g"
-     ]
-    ],
-    "source": "新浪7x24",
-    "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwrcz2781963.d.html"
-   },
-   {
-    "id": 4,
+    "id": 1,
     "etype": "E1",
     "etype_name": "中東武裝衝突升級",
     "color": "#ffb020",
@@ -1542,8 +1368,8 @@
     "name": "中東 · 伊朗/以色列",
     "title": "🟠 中東 · 伊朗/以色列 · 中東武裝衝突升級",
     "loc": "📍 中東 · 伊朗/以色列",
-    "time": "12/12 20:34 HKT · 新浪7x24",
-    "headline": "埃及总统塞西：在艾森科特当选以色列总理后，我们渴望实现中东地区的和平与稳定。我们重申恪守近50年前签署的埃及-以色列和平条约的基本原则。我们正推动实现巴勒斯坦问",
+    "time": "12/11 22:28 HKT · CNBC World",
+    "headline": "Who is Gadi Eisenkot, Israel’s new prime minister?",
     "chain": [
      "中東交火升級 → 原油供應中斷風險定價",
      "油價急升 → 通脹預期升溫、美債息升",
@@ -1588,8 +1414,182 @@
       "g"
      ]
     ],
+    "source": "CNBC World",
+    "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html"
+   },
+   {
+    "id": 2,
+    "etype": "E3",
+    "etype_name": "紅海/蘇伊士航道中斷",
+    "color": "#ffb020",
+    "cls": "amber",
+    "card_cls": "hot",
+    "flag": [
+     "⚡ SIGNAL EVENT",
+     "hot"
+    ],
+    "severity": "med",
+    "lat": 14.7,
+    "lng": 42.5,
+    "name": "紅海 · 曼德海峽",
+    "title": "🟠 紅海 · 曼德海峽 · 紅海/蘇伊士航道中斷",
+    "loc": "📍 紅海 · 曼德海峽",
+    "time": "12/13 12:37 HKT · 新浪7x24",
+    "headline": "沙特领导的联军称，拦截了也门胡塞武装向利雅得地区发射的无人机。",
+    "chain": [
+     "紅海船隻遇襲 → 航運繞道好望角（+10-14 日）",
+     "集裝箱運價攀升 → 供應鏈成本轉嫁",
+     "原油影響溫和，主要衝擊航運同零售"
+    ],
+    "if_then": "如果 繞道持續逾兩週，就 航運股續強、零售成本壓力浮現，TEX 留意出貨指引",
+    "assets": [
+     [
+      "🛢️",
+      "WTI 原油",
+      "↑",
+      "g"
+     ],
+     [
+      "🚢",
+      "航運",
+      "↑",
+      "g"
+     ]
+    ],
     "source": "新浪7x24",
-    "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwrcz2834121.d.html"
+    "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipp3642928.d.html"
+   },
+   {
+    "id": 3,
+    "etype": "E8",
+    "etype_name": "央行意外鷹派（加息/縮表）",
+    "color": "#ffb020",
+    "cls": "amber",
+    "card_cls": "hot",
+    "flag": [
+     "⚡ SIGNAL EVENT",
+     "hot"
+    ],
+    "severity": "med",
+    "lat": 35.7,
+    "lng": 139.7,
+    "name": "東京 · 日銀",
+    "title": "🟠 東京 · 日銀 · 央行意外鷹派（加息/縮表）",
+    "loc": "📍 東京 · 日銀",
+    "time": "12/13 13:00 HKT · 新浪7x24",
+    "headline": "欧英日央行，下周或集体加息",
+    "chain": [
+     "央行意外鷹派（加息/縮表）→ 實際利率升",
+     "金/成長股估值受壓、美元走強",
+     "⚠️ 日央行加息可觸發套息拆倉跨市場連鎖急跌"
+    ],
+    "if_then": "如果 鷹派落地，就 金/成長股受壓、美元強；留意日央行加息引發拆倉",
+    "assets": [
+     [
+      "📈",
+      "美債 10Y",
+      "↑↑",
+      "g"
+     ],
+     [
+      "💾",
+      "半導體",
+      "↓↓",
+      "r"
+     ],
+     [
+      "🥇",
+      "黃金 XAU",
+      "↓",
+      "r"
+     ],
+     [
+      "🥈",
+      "白銀 XAG",
+      "↓",
+      "r"
+     ],
+     [
+      "💵",
+      "美元 DXY",
+      "↑",
+      "g"
+     ],
+     [
+      "😱",
+      "VIX 恐慌",
+      "↑",
+      "g"
+     ]
+    ],
+    "source": "新浪7x24",
+    "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipr5188881.d.html"
+   },
+   {
+    "id": 4,
+    "etype": "E8",
+    "etype_name": "央行意外鷹派（加息/縮表）",
+    "color": "#ffb020",
+    "cls": "amber",
+    "card_cls": "hot",
+    "flag": [
+     "⚡ SIGNAL EVENT",
+     "hot"
+    ],
+    "severity": "med",
+    "lat": 38.9,
+    "lng": -77.0,
+    "name": "華盛頓 · 聯儲局",
+    "title": "🟠 華盛頓 · 聯儲局 · 央行意外鷹派（加息/縮表）",
+    "loc": "📍 華盛頓 · 聯儲局",
+    "time": "12/12 23:33 HKT · CNBC",
+    "headline": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+    "chain": [
+     "央行意外鷹派（加息/縮表）→ 實際利率升",
+     "金/成長股估值受壓、美元走強",
+     "⚠️ 日央行加息可觸發套息拆倉跨市場連鎖急跌"
+    ],
+    "if_then": "如果 鷹派落地，就 金/成長股受壓、美元強；留意日央行加息引發拆倉",
+    "assets": [
+     [
+      "📈",
+      "美債 10Y",
+      "↑↑",
+      "g"
+     ],
+     [
+      "💾",
+      "半導體",
+      "↓↓",
+      "r"
+     ],
+     [
+      "🥇",
+      "黃金 XAU",
+      "↓",
+      "r"
+     ],
+     [
+      "🥈",
+      "白銀 XAG",
+      "↓",
+      "r"
+     ],
+     [
+      "💵",
+      "美元 DXY",
+      "↑",
+      "g"
+     ],
+     [
+      "😱",
+      "VIX 恐慌",
+      "↑",
+      "g"
+     ]
+    ],
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html"
    },
    {
     "id": 5,
@@ -1660,22 +1660,6 @@
   ],
   "arcs": [
    {
-    "startLat": 50.5,
-    "startLng": 30.5,
-    "endLat": 50.1,
-    "endLng": 8.7,
-    "color": "#ff4d6d",
-    "etype": "E5"
-   },
-   {
-    "startLat": 50.5,
-    "startLng": 30.5,
-    "endLat": 51.5,
-    "endLng": -0.1,
-    "color": "#ff4d6d",
-    "etype": "E5"
-   },
-   {
     "startLat": 31.5,
     "startLng": 34.5,
     "endLat": 35.7,
@@ -1698,6 +1682,62 @@
     "endLng": 8.7,
     "color": "#ff4d6d",
     "etype": "E2"
+   },
+   {
+    "startLat": 31.5,
+    "startLng": 34.5,
+    "endLat": 51.5,
+    "endLng": -0.1,
+    "color": "#ffb020",
+    "etype": "E1"
+   },
+   {
+    "startLat": 14.7,
+    "startLng": 42.5,
+    "endLat": 51.5,
+    "endLng": -0.1,
+    "color": "#ffb020",
+    "etype": "E3"
+   },
+   {
+    "startLat": 14.7,
+    "startLng": 42.5,
+    "endLat": 1.35,
+    "endLng": 103.8,
+    "color": "#ffb020",
+    "etype": "E3"
+   },
+   {
+    "startLat": 35.7,
+    "startLng": 139.7,
+    "endLat": 40.7,
+    "endLng": -74.0,
+    "color": "#ffb020",
+    "etype": "E8"
+   },
+   {
+    "startLat": 35.7,
+    "startLng": 139.7,
+    "endLat": 51.5,
+    "endLng": -0.1,
+    "color": "#ffb020",
+    "etype": "E8"
+   },
+   {
+    "startLat": 35.7,
+    "startLng": 139.7,
+    "endLat": 22.3,
+    "endLng": 114.2,
+    "color": "#ffb020",
+    "etype": "E8"
+   },
+   {
+    "startLat": 35.7,
+    "startLng": 139.7,
+    "endLat": 1.35,
+    "endLng": 103.8,
+    "color": "#ffb020",
+    "etype": "E8"
    },
    {
     "startLat": 38.9,
@@ -1732,30 +1772,6 @@
     "etype": "E8"
    },
    {
-    "startLat": 14.7,
-    "startLng": 42.5,
-    "endLat": 51.5,
-    "endLng": -0.1,
-    "color": "#ffb020",
-    "etype": "E3"
-   },
-   {
-    "startLat": 14.7,
-    "startLng": 42.5,
-    "endLat": 1.35,
-    "endLng": 103.8,
-    "color": "#ffb020",
-    "etype": "E3"
-   },
-   {
-    "startLat": 31.5,
-    "startLng": 34.5,
-    "endLat": 51.5,
-    "endLng": -0.1,
-    "color": "#ffb020",
-    "etype": "E1"
-   },
-   {
     "startLat": 31.5,
     "startLng": 34.5,
     "endLat": 40.7,
@@ -1774,7 +1790,7 @@
      "time_hkt": "2026-12-07 21:30",
      "time_hm": "21:30",
      "date_label": "12/07",
-     "delta_hours": -119.5,
+     "delta_hours": -135.7,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1786,7 +1802,7 @@
      "time_hkt": "2026-12-08 11:30",
      "time_hm": "11:30",
      "date_label": "12/08",
-     "delta_hours": -105.5,
+     "delta_hours": -121.7,
      "forecast": "4.85%",
      "previous": "4.85%",
      "impact": "High",
@@ -1798,7 +1814,7 @@
      "time_hkt": "2026-12-08 11:30",
      "time_hm": "11:30",
      "date_label": "12/08",
-     "delta_hours": -105.5,
+     "delta_hours": -121.7,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1810,7 +1826,7 @@
      "time_hkt": "2026-12-08 12:30",
      "time_hm": "12:30",
      "date_label": "12/08",
-     "delta_hours": -104.5,
+     "delta_hours": -120.7,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1822,7 +1838,7 @@
      "time_hkt": "2026-12-09 09:00",
      "time_hm": "09:00",
      "date_label": "12/09",
-     "delta_hours": -84.0,
+     "delta_hours": -100.2,
      "forecast": "3.00%",
      "previous": "2.75%",
      "impact": "High",
@@ -1834,7 +1850,7 @@
      "time_hkt": "2026-12-09 09:00",
      "time_hm": "09:00",
      "date_label": "12/09",
-     "delta_hours": -84.0,
+     "delta_hours": -100.2,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1846,7 +1862,7 @@
      "time_hkt": "2026-12-09 09:00",
      "time_hm": "09:00",
      "date_label": "12/09",
-     "delta_hours": -84.0,
+     "delta_hours": -100.2,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1858,7 +1874,7 @@
      "time_hkt": "2026-12-09 10:00",
      "time_hm": "10:00",
      "date_label": "12/09",
-     "delta_hours": -83.0,
+     "delta_hours": -99.2,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1870,7 +1886,7 @@
      "time_hkt": "2026-12-09 22:45",
      "time_hm": "22:45",
      "date_label": "12/09",
-     "delta_hours": -70.3,
+     "delta_hours": -86.4,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1882,7 +1898,7 @@
      "time_hkt": "2026-12-09 22:45",
      "time_hm": "22:45",
      "date_label": "12/09",
-     "delta_hours": -70.3,
+     "delta_hours": -86.4,
      "forecast": "2.75%",
      "previous": "2.50%",
      "impact": "High",
@@ -1894,7 +1910,7 @@
      "time_hkt": "2026-12-09 23:30",
      "time_hm": "23:30",
      "date_label": "12/09",
-     "delta_hours": -69.5,
+     "delta_hours": -85.7,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1906,7 +1922,7 @@
      "time_hkt": "2026-12-10 03:00",
      "time_hm": "03:00",
      "date_label": "12/10",
-     "delta_hours": -66.0,
+     "delta_hours": -82.2,
      "forecast": "4.25%",
      "previous": "4.00%",
      "impact": "High",
@@ -1918,7 +1934,7 @@
      "time_hkt": "2026-12-10 03:00",
      "time_hm": "03:00",
      "date_label": "12/10",
-     "delta_hours": -66.0,
+     "delta_hours": -82.2,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1930,7 +1946,7 @@
      "time_hkt": "2026-12-10 03:00",
      "time_hm": "03:00",
      "date_label": "12/10",
-     "delta_hours": -66.0,
+     "delta_hours": -82.2,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1942,7 +1958,7 @@
      "time_hkt": "2026-12-10 03:30",
      "time_hm": "03:30",
      "date_label": "12/10",
-     "delta_hours": -65.5,
+     "delta_hours": -81.7,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1954,7 +1970,7 @@
      "time_hkt": "2026-12-10 16:30",
      "time_hm": "16:30",
      "date_label": "12/10",
-     "delta_hours": -52.5,
+     "delta_hours": -68.7,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1966,7 +1982,7 @@
      "time_hkt": "2026-12-10 16:30",
      "time_hm": "16:30",
      "date_label": "12/10",
-     "delta_hours": -52.5,
+     "delta_hours": -68.7,
      "forecast": "0.00%",
      "previous": "0.00%",
      "impact": "High",
@@ -1978,7 +1994,7 @@
      "time_hkt": "2026-12-10 17:00",
      "time_hm": "17:00",
      "date_label": "12/10",
-     "delta_hours": -52.0,
+     "delta_hours": -68.2,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1990,7 +2006,7 @@
      "time_hkt": "2026-12-10 21:30",
      "time_hm": "21:30",
      "date_label": "12/10",
-     "delta_hours": -47.5,
+     "delta_hours": -63.7,
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -2002,7 +2018,7 @@
      "time_hkt": "2026-12-10 21:30",
      "time_hm": "21:30",
      "date_label": "12/10",
-     "delta_hours": -47.5,
+     "delta_hours": -63.7,
      "forecast": "2.9%",
      "previous": "2.6%",
      "impact": "High",
@@ -2014,7 +2030,7 @@
      "time_hkt": "2026-12-10 21:30",
      "time_hm": "21:30",
      "date_label": "12/10",
-     "delta_hours": -47.5,
+     "delta_hours": -63.7,
      "forecast": "-0.1%",
      "previous": "0.4%",
      "impact": "High",
@@ -2026,7 +2042,7 @@
      "time_hkt": "2026-12-10 21:30",
      "time_hm": "21:30",
      "date_label": "12/10",
-     "delta_hours": -47.5,
+     "delta_hours": -63.7,
      "forecast": "3.7%",
      "previous": "3.7%",
      "impact": "High",
@@ -2038,7 +2054,7 @@
      "time_hkt": "2026-12-11 15:00",
      "time_hm": "15:00",
      "date_label": "12/11",
-     "delta_hours": -30.0,
+     "delta_hours": -46.2,
      "forecast": "0.1%",
      "previous": "0.2%",
      "impact": "High",
@@ -2207,12 +2223,12 @@
   "brief": [
    {
     "cat": "risk",
-    "txt": "烏克蘭 · 基輔俄烏戰事升級：5. Russia’s Military Maps Paint a Mislea",
-    "ifthen": "如果 斷供或核威脅升級，就 天然氣/金價急升，歐洲資產避險",
+    "txt": "中東 · 伊朗/以色列霍爾木茲/海灣航道封鎖：U.S. naval blockade against Iran could t",
+    "ifthen": "如果 海峽 48h 內未恢復通行，就 WTI 見 $90 並帶動金銀破位，收緊風險倉",
     "tags": [
+     "🛢️ 原油 ↑↑",
      "⛽天然氣 ↑↑",
-     "🥇XAU ↑",
-     "🛢️ 原油 ↑"
+     "🚢航運 ↑↑"
     ],
     "no": "BRIEF // 01",
     "color": "#ff4d6d",
@@ -2242,11 +2258,11 @@
    },
    {
     "cat": "geo",
-    "txt": "華盛頓 · 聯儲局：US inflation holds at 3.7%, offers little ",
-    "ifthen": "如果 鷹派落地，就 金/成長股受壓、美元強；留意日央行加息引發拆倉",
+    "txt": "紅海 · 曼德海峽：沙特领导的联军称，拦截了也门胡塞武装向利雅得地区发射的无人机。",
+    "ifthen": "如果 繞道持續逾兩週，就 航運股續強、零售成本壓力浮現，TEX 留意出貨指引",
     "tags": [
-     "📈 ↑↑",
-     "💾 ↓↓"
+     "🛢️ ↑",
+     "🚢 ↑"
     ],
     "no": "BRIEF // 04",
     "color": "#2dd4ff",
@@ -2254,14 +2270,6 @@
    }
   ],
   "feed": [
-   {
-    "time_hm": "12/11 01:30",
-    "source": "CoinTelegraph",
-    "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
-    "url": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "theme": "crypto",
-    "is_event": true
-   },
    {
     "time_hm": "12/11 21:20",
     "source": "ForexLive",
@@ -2271,11 +2279,11 @@
     "is_event": true
    },
    {
-    "time_hm": "12/11 23:00",
-    "source": "OilPrice",
-    "title": "5. Russia’s Military Maps Paint a Misleading Picture of the Ukraine War",
-    "url": "https://oilprice.com/Geopolitics/Europe/5-Russias-Military-Maps-Paint-a-Misleading-Picture-of-the-Ukraine-War.html",
-    "theme": "geo",
+    "time_hm": "12/11 22:28",
+    "source": "CNBC World",
+    "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
+    "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+    "theme": "stock",
     "is_event": true
    },
    {
@@ -2287,19 +2295,27 @@
     "is_event": true
    },
    {
-    "time_hm": "12/12 18:50",
+    "time_hm": "12/12 23:33",
+    "source": "CNBC",
+    "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+    "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+    "theme": "macro",
+    "is_event": true
+   },
+   {
+    "time_hm": "12/13 12:37",
     "source": "新浪7x24",
-    "title": "胡塞武装称沙特主导联军空袭也门萨达 已致55人死亡",
-    "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwrcz2781963.d.html",
+    "title": "沙特领导的联军称，拦截了也门胡塞武装向利雅得地区发射的无人机。",
+    "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipp3642928.d.html",
     "theme": "stock",
     "is_event": true
    },
    {
-    "time_hm": "12/12 20:34",
+    "time_hm": "12/13 13:00",
     "source": "新浪7x24",
-    "title": "埃及总统塞西：在艾森科特当选以色列总理后，我们渴望实现中东地区的和平与稳定。我们重申恪守近50年前签署的埃及-以色列和平条约的基本原则。我们正推动实现巴勒斯坦问",
-    "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwrcz2834121.d.html",
-    "theme": "stock",
+    "title": "欧英日央行，下周或集体加息",
+    "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipr5188881.d.html",
+    "theme": "macro",
     "is_event": true
    },
    {
@@ -2584,14 +2600,14 @@
    "gdelt": "SKIP/FAIL（RSS 補頂）"
   },
   "event_counts": {
-   "E1": 3,
+   "E1": 1,
    "E2": 1,
    "E3": 1,
    "E4": 0,
-   "E5": 1,
+   "E5": 0,
    "E6": 0,
    "E7": 0,
-   "E8": 2,
+   "E8": 3,
    "E9": 0,
    "E10": 0,
    "E11": 0,
