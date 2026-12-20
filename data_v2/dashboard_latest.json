@@ -1,14 +1,14 @@
 {
  "bundle": {
-  "collected_at": "2026-12-20T10:53:17.244154+08:00",
-  "collected_at_hkt": "2026-12-20 10:53 HKT",
+  "collected_at": "2026-12-21T01:41:41.370649+08:00",
+  "collected_at_hkt": "2026-12-21 01:41 HKT",
   "sources_status": {
    "cnbc": "OK · 16 符號",
    "tencent_us": "OK · 6 隻美股（覆蓋 CNBC）",
    "fred": "FAIL",
    "sina_quotes": "OK · 5 品種（備援）",
    "forexfactory": "OK · 未來24h 0 個 High 事件",
-   "gdelt": "OK · 15 條"
+   "gdelt": "SKIP/FAIL（RSS 補頂）"
   },
   "quotes": {
    "VIX": {
@@ -96,7 +96,7 @@
     "low": 3657.2,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "7:24 PM EST",
+    "last_timedate": "4:50 AM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -123,16 +123,16 @@
     "symbol": "@GC.1",
     "key": "GOLD_FUT",
     "name": "Gold COMEX (Feb'27)",
-    "last": 3675.1,
-    "change": -59.5,
-    "change_pct": -1.59,
-    "prev_close": 3734.6,
-    "open": 3717.5,
-    "high": 3731.8,
-    "low": 3644.2,
+    "last": 3677.9,
+    "change": null,
+    "change_pct": null,
+    "prev_close": 3677.9,
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "6:43 PM EST",
+    "last_timedate": "12/19/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -141,16 +141,16 @@
     "symbol": "@CL.1",
     "key": "WTI",
     "name": "WTI Crude (Jan'27)",
-    "last": 81.6,
-    "change": 0.09,
-    "change_pct": 0.11,
-    "prev_close": 81.51,
-    "open": 81.15,
-    "high": 82.15,
-    "low": 80.33,
+    "last": 81.25,
+    "change": null,
+    "change_pct": null,
+    "prev_close": 81.25,
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "6:43 PM EST",
+    "last_timedate": "12/19/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -159,16 +159,16 @@
     "symbol": "@SI.1",
     "key": "SILVER_FUT",
     "name": "Silver COMEX (Mar'27)",
-    "last": 43.105,
-    "change": -0.617,
-    "change_pct": -1.41,
-    "prev_close": 43.722,
-    "open": 43.585,
-    "high": 43.655,
-    "low": 42.325,
+    "last": 43.139,
+    "change": null,
+    "change_pct": null,
+    "prev_close": 43.139,
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "6:43 PM EST",
+    "last_timedate": "12/19/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -195,16 +195,16 @@
     "symbol": "BTC.CM=",
     "key": "BTC",
     "name": "Bitcoin/USD Coin Metrics",
-    "last": 46650.24,
-    "change": 1089.73,
-    "change_pct": 2.39,
-    "prev_close": 45560.51,
-    "open": 45628.88,
-    "high": 47427.6,
-    "low": 45475.15,
+    "last": 46757.53,
+    "change": -214.61,
+    "change_pct": -0.46,
+    "prev_close": 46972.14,
+    "open": 46956.5,
+    "high": 47330.4,
+    "low": 46002.25,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "9:53 PM EST",
+    "last_timedate": "12:41 PM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -404,7 +404,7 @@
     "low": 3657.2,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "7:24 PM EST",
+    "last_timedate": "4:50 AM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -431,16 +431,16 @@
     "symbol": "@GC.1",
     "key": "GOLD_FUT",
     "name": "Gold COMEX (Feb'27)",
-    "last": 3675.1,
-    "change": -59.5,
-    "change_pct": -1.59,
-    "prev_close": 3734.6,
-    "open": 3717.5,
-    "high": 3731.8,
-    "low": 3644.2,
+    "last": 3677.9,
+    "change": null,
+    "change_pct": null,
+    "prev_close": 3677.9,
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "6:43 PM EST",
+    "last_timedate": "12/19/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -449,16 +449,16 @@
     "symbol": "@CL.1",
     "key": "WTI",
     "name": "WTI Crude (Jan'27)",
-    "last": 81.6,
-    "change": 0.09,
-    "change_pct": 0.11,
-    "prev_close": 81.51,
-    "open": 81.15,
-    "high": 82.15,
-    "low": 80.33,
+    "last": 81.25,
+    "change": null,
+    "change_pct": null,
+    "prev_close": 81.25,
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "6:43 PM EST",
+    "last_timedate": "12/19/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -467,16 +467,16 @@
     "symbol": "@SI.1",
     "key": "SILVER_FUT",
     "name": "Silver COMEX (Mar'27)",
-    "last": 43.105,
-    "change": -0.617,
-    "change_pct": -1.41,
-    "prev_close": 43.722,
-    "open": 43.585,
-    "high": 43.655,
-    "low": 42.325,
+    "last": 43.139,
+    "change": null,
+    "change_pct": null,
+    "prev_close": 43.139,
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "6:43 PM EST",
+    "last_timedate": "12/19/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -503,16 +503,16 @@
     "symbol": "BTC.CM=",
     "key": "BTC",
     "name": "Bitcoin/USD Coin Metrics",
-    "last": 46650.24,
-    "change": 1089.73,
-    "change_pct": 2.39,
-    "prev_close": 45560.51,
-    "open": 45628.88,
-    "high": 47427.6,
-    "low": 45475.15,
+    "last": 46757.53,
+    "change": -214.61,
+    "change_pct": -0.46,
+    "prev_close": 46972.14,
+    "open": 46956.5,
+    "high": 47330.4,
+    "low": 46002.25,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "9:53 PM EST",
+    "last_timedate": "12:41 PM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -759,252 +759,48 @@
    "next48h": [],
    "all_high": [
     {
-     "title": "CPI m/m",
+     "title": "GDP m/m",
      "country": "CAD",
-     "time_hkt": "2026-12-14 21:30",
+     "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
-     "date_label": "12/14",
-     "delta_hours": -133.4,
-     "forecast": "-0.4%",
-     "previous": "0.2%",
+     "date_label": "12/23",
+     "delta_hours": 67.8,
+     "forecast": "0.2%",
+     "previous": "-0.3%",
      "impact": "High",
      "source": "ForexFactory"
     },
     {
-     "title": "Median CPI y/y",
-     "country": "CAD",
-     "time_hkt": "2026-12-14 21:30",
-     "time_hm": "21:30",
-     "date_label": "12/14",
-     "delta_hours": -133.4,
-     "forecast": "2.1%",
-     "previous": "2.0%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Trimmed CPI y/y",
-     "country": "CAD",
-     "time_hkt": "2026-12-14 21:30",
-     "time_hm": "21:30",
-     "date_label": "12/14",
-     "delta_hours": -133.4,
-     "forecast": "1.9%",
-     "previous": "1.8%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Unemployment Rate",
-     "country": "GBP",
-     "time_hkt": "2026-12-15 15:00",
-     "time_hm": "15:00",
-     "date_label": "12/15",
-     "delta_hours": -115.9,
-     "forecast": "4.6%",
-     "previous": "4.6%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Core PPI m/m",
+     "title": "Core PCE Price Index m/m",
      "country": "USD",
-     "time_hkt": "2026-12-15 21:30",
+     "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
-     "date_label": "12/15",
-     "delta_hours": -109.4,
+     "date_label": "12/23",
+     "delta_hours": 67.8,
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
      "source": "ForexFactory"
     },
     {
-     "title": "PPI m/m",
+     "title": "Final GDP q/q",
      "country": "USD",
-     "time_hkt": "2026-12-15 21:30",
+     "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
-     "date_label": "12/15",
-     "delta_hours": -109.4,
-     "forecast": "-0.1%",
-     "previous": "0.3%",
+     "date_label": "12/23",
+     "delta_hours": 67.8,
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "source": "ForexFactory"
     },
     {
-     "title": "CPI y/y",
-     "country": "GBP",
-     "time_hkt": "2026-12-16 15:00",
-     "time_hm": "15:00",
-     "date_label": "12/16",
-     "delta_hours": -91.9,
-     "forecast": "3.7%",
-     "previous": "3.6%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Core Retail Sales m/m",
-     "country": "USD",
-     "time_hkt": "2026-12-16 21:30",
-     "time_hm": "21:30",
-     "date_label": "12/16",
-     "delta_hours": -85.4,
-     "forecast": "-0.1%",
-     "previous": "0.6%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Retail Sales m/m",
-     "country": "USD",
-     "time_hkt": "2026-12-16 21:30",
-     "time_hm": "21:30",
-     "date_label": "12/16",
-     "delta_hours": -85.4,
-     "forecast": "0.0%",
-     "previous": "0.2%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "GDP q/q",
-     "country": "NZD",
-     "time_hkt": "2026-12-17 05:45",
-     "time_hm": "05:45",
-     "date_label": "12/17",
-     "delta_hours": -77.1,
-     "forecast": "0.5%",
-     "previous": "0.2%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Employment Change",
-     "country": "AUD",
-     "time_hkt": "2026-12-17 08:30",
-     "time_hm": "08:30",
-     "date_label": "12/17",
-     "delta_hours": -74.4,
-     "forecast": "21.5K",
-     "previous": "-43.5K",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Unemployment Rate",
-     "country": "AUD",
-     "time_hkt": "2026-12-17 08:30",
-     "time_hm": "08:30",
-     "date_label": "12/17",
-     "delta_hours": -74.4,
-     "forecast": "4.9%",
-     "previous": "4.9%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Monetary Policy Summary",
-     "country": "GBP",
-     "time_hkt": "2026-12-17 20:00",
-     "time_hm": "20:00",
-     "date_label": "12/17",
-     "delta_hours": -62.9,
-     "forecast": "",
-     "previous": "",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "MPC Official Bank Rate Votes",
-     "country": "GBP",
-     "time_hkt": "2026-12-17 20:00",
-     "time_hm": "20:00",
-     "date_label": "12/17",
-     "delta_hours": -62.9,
-     "forecast": "5-0-4",
-     "previous": "9-0-0",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Official Bank Rate",
-     "country": "GBP",
-     "time_hkt": "2026-12-17 20:00",
-     "time_hm": "20:00",
-     "date_label": "12/17",
-     "delta_hours": -62.9,
-     "forecast": "4.25%",
-     "previous": "4.00%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Main Refinancing Rate",
-     "country": "EUR",
-     "time_hkt": "2026-12-17 21:15",
-     "time_hm": "21:15",
-     "date_label": "12/17",
-     "delta_hours": -61.6,
-     "forecast": "2.90%",
-     "previous": "2.65%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Monetary Policy Statement",
-     "country": "EUR",
-     "time_hkt": "2026-12-17 21:15",
-     "time_hm": "21:15",
-     "date_label": "12/17",
-     "delta_hours": -61.6,
-     "forecast": "",
-     "previous": "",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "ECB Press Conference",
-     "country": "EUR",
-     "time_hkt": "2026-12-17 21:45",
-     "time_hm": "21:45",
-     "date_label": "12/17",
-     "delta_hours": -61.1,
-     "forecast": "",
-     "previous": "",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "BOJ Policy Rate",
+     "title": "BOJ Gov Ueda Speaks",
      "country": "JPY",
-     "time_hkt": "2026-12-18 10:53",
-     "time_hm": "10:53",
-     "date_label": "12/18",
-     "delta_hours": -48.0,
-     "forecast": "<1.50%",
-     "previous": "<1.25%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Monetary Policy Statement",
-     "country": "JPY",
-     "time_hkt": "2026-12-18 10:53",
-     "time_hm": "10:53",
-     "date_label": "12/18",
-     "delta_hours": -48.0,
-     "forecast": "",
-     "previous": "",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "BOJ Press Conference",
-     "country": "JPY",
-     "time_hkt": "2026-12-18 14:30",
-     "time_hm": "14:30",
-     "date_label": "12/18",
-     "delta_hours": -44.4,
+     "time_hkt": "2026-12-24 09:05",
+     "time_hm": "09:05",
+     "date_label": "12/24",
+     "delta_hours": 79.4,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1012,17 +808,17 @@
     }
    ]
   },
-  "elapsed_sec": 247.4
+  "elapsed_sec": 248.4
  },
  "dash_data": {
-  "generated_iso": "2026-12-20T10:53:17.236409+08:00",
-  "date_str": "2026-12-20",
+  "generated_iso": "2026-12-21T01:41:41.358624+08:00",
+  "date_str": "2026-12-21",
   "date_parts": {
    "y": 2026,
    "m": 12,
-   "d": 20
+   "d": 21
   },
-  "weekday": "星期日",
+  "weekday": "星期一",
   "edition": "evening",
   "edition_label": "晚間版",
   "quotes": {
@@ -1081,30 +877,30 @@
     "mkt_status": "REG_MKT"
    },
    "GOLD_FUT": {
-    "last": 3675.1,
-    "change_pct": -1.59,
+    "last": 3677.9,
+    "change_pct": null,
     "change_bp": null,
-    "prev_close": 3734.6,
-    "high": 3731.8,
-    "low": 3644.2,
+    "prev_close": 3677.9,
+    "high": 0.0,
+    "low": 0.0,
     "mkt_status": "REG_MKT"
    },
    "WTI": {
-    "last": 81.6,
-    "change_pct": 0.11,
+    "last": 81.25,
+    "change_pct": null,
     "change_bp": null,
-    "prev_close": 81.51,
-    "high": 82.15,
-    "low": 80.33,
+    "prev_close": 81.25,
+    "high": 0.0,
+    "low": 0.0,
     "mkt_status": "REG_MKT"
    },
    "SILVER_FUT": {
-    "last": 43.105,
-    "change_pct": -1.41,
+    "last": 43.139,
+    "change_pct": null,
     "change_bp": null,
-    "prev_close": 43.722,
-    "high": 43.655,
-    "low": 42.325,
+    "prev_close": 43.139,
+    "high": 0.0,
+    "low": 0.0,
     "mkt_status": "REG_MKT"
    },
    "GDX": {
@@ -1117,12 +913,12 @@
     "mkt_status": "POST_MKT"
    },
    "BTC": {
-    "last": 46650.24,
-    "change_pct": 2.39,
+    "last": 46757.53,
+    "change_pct": -0.46,
     "change_bp": null,
-    "prev_close": 45560.51,
-    "high": 47427.6,
-    "low": 45475.15,
+    "prev_close": 46972.14,
+    "high": 47330.4,
+    "low": 46002.25,
     "mkt_status": "REG_MKT"
    },
    "VEEV": {
@@ -1181,7 +977,7 @@
    }
   },
   "thermo": {
-   "total": 23,
+   "total": 28,
    "regime": "risk-on",
    "regime_icon": "🟢",
    "regime_label": "進攻模式",
@@ -1220,11 +1016,11 @@
      "key": "BTC",
      "label": "比特幣",
      "weight": 15,
-     "value": 46650.24,
-     "chg": 2.39,
+     "value": 46757.53,
+     "chg": -0.46,
      "chg_unit": "%",
-     "score": 0,
-     "note": "BTC 單日漲 >1%，高 beta 風險偏好強"
+     "score": 5,
+     "note": "BTC ±1% 以內，橫行"
     },
     {
      "key": "GDX",
@@ -1250,14 +1046,14 @@
      "key": "WTI",
      "label": "WTI 原油",
      "weight": 10,
-     "value": 81.6,
-     "chg": 0.11,
+     "value": 81.25,
+     "chg": 0.0,
      "chg_unit": "%",
      "score": 3,
      "note": "油 ±1.5% 以內"
     }
    ],
-   "needle_pct": 23
+   "needle_pct": 28
   },
   "regime_sub": "RISK-ON · EA 正常運行，趨勢策略順風",
   "events": [
@@ -1329,72 +1125,6 @@
    },
    {
     "id": 1,
-    "etype": "E8",
-    "etype_name": "央行意外鷹派（加息/縮表）",
-    "color": "#ffb020",
-    "cls": "amber",
-    "card_cls": "hot",
-    "flag": [
-     "⚡ SIGNAL EVENT",
-     "hot"
-    ],
-    "severity": "med",
-    "lat": 35.7,
-    "lng": 139.7,
-    "name": "東京 · 日銀",
-    "title": "🟠 東京 · 日銀 · 央行意外鷹派（加息/縮表）",
-    "loc": "📍 東京 · 日銀",
-    "time": "12/18 21:22 HKT · ForexLive",
-    "headline": "Morning Kickstart: BOJ hikes rates, the USD is mixed and stocks mixed too",
-    "chain": [
-     "央行意外鷹派（加息/縮表）→ 實際利率升",
-     "金/成長股估值受壓、美元走強",
-     "⚠️ 日央行加息可觸發套息拆倉跨市場連鎖急跌"
-    ],
-    "if_then": "如果 鷹派落地，就 金/成長股受壓、美元強；留意日央行加息引發拆倉",
-    "assets": [
-     [
-      "📈",
-      "美債 10Y",
-      "↑↑",
-      "g"
-     ],
-     [
-      "💾",
-      "半導體",
-      "↓↓",
-      "r"
-     ],
-     [
-      "🥇",
-      "黃金 XAU",
-      "↓",
-      "r"
-     ],
-     [
-      "🥈",
-      "白銀 XAG",
-      "↓",
-      "r"
-     ],
-     [
-      "💵",
-      "美元 DXY",
-      "↑",
-      "g"
-     ],
-     [
-      "😱",
-      "VIX 恐慌",
-      "↑",
-      "g"
-     ]
-    ],
-    "source": "ForexLive",
-    "url": "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/"
-   },
-   {
-    "id": 2,
     "etype": "E3",
     "etype_name": "紅海/蘇伊士航道中斷",
     "color": "#ffb020",
@@ -1436,9 +1166,9 @@
     "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html"
    },
    {
-    "id": 3,
-    "etype": "E6",
-    "etype_name": "中美關稅升級",
+    "id": 2,
+    "etype": "E1",
+    "etype_name": "中東武裝衝突升級",
     "color": "#ffb020",
     "cls": "amber",
     "card_cls": "hot",
@@ -1447,109 +1177,43 @@
      "hot"
     ],
     "severity": "med",
-    "lat": 38.9,
-    "lng": -77.0,
-    "name": "華盛頓 · 聯儲局",
-    "title": "🟠 華盛頓 · 聯儲局 · 中美關稅升級",
-    "loc": "📍 華盛頓 · 聯儲局",
-    "time": "12/18 21:48 HKT · ForexLive",
-    "headline": "Williams says policy needs to be more restrictive as demand becomes the \"new thing\" for in",
+    "lat": 31.5,
+    "lng": 34.5,
+    "name": "中東 · 伊朗/以色列",
+    "title": "🟠 中東 · 伊朗/以色列 · 中東武裝衝突升級",
+    "loc": "📍 中東 · 伊朗/以色列",
+    "time": "12/21 00:16 HKT · 新浪7x24",
+    "headline": "以色列媒体：作为以色列国防军摧毁加沙地带基础设施行动的一部分，加沙边境地区居民未来数小时内将听到爆炸声。",
     "chain": [
-     "中美關稅升級 → 成本稅推升物價、壓縮企業利潤",
-     "港股/科技/供應鏈 ↓↓；鋁鋼關稅推工業機械成本",
-     "美元走強，黃金避險受惠"
+     "中東交火升級 → 原油供應中斷風險定價",
+     "油價急升 → 通脹預期升溫、美債息升",
+     "避險資金湧入金銀，VIX 抬頭"
     ],
-    "if_then": "如果 關稅正式落地，就 港股/科技/供應鏈 ↓↓，TEX 成本端受壓、FND 審慎",
+    "if_then": "如果 72h 內進一步升級，就 油價風險溢價擴大、XAU 加倉；否則溢價通常回吐一半以上",
     "assets": [
-     [
-      "🇭🇰",
-      "港股",
-      "↓↓",
-      "r"
-     ],
-     [
-      "💾",
-      "半導體",
-      "↓↓",
-      "r"
-     ],
-     [
-      "🥇",
-      "黃金 XAU",
-      "↑",
-      "g"
-     ],
-     [
-      "🥈",
-      "白銀 XAG",
-      "↓",
-      "r"
-     ],
      [
       "🛢️",
       "WTI 原油",
-      "↓",
-      "r"
-     ],
-     [
-      "💵",
-      "美元 DXY",
-      "↑",
-      "g"
-     ]
-    ],
-    "source": "ForexLive",
-    "url": "https://investinglive.com/central-banks/williams-says-policy-needs-to-be-more-restrictive-as-demand-becomes-the-new-thing-for-inflation/"
-   },
-   {
-    "id": 4,
-    "etype": "E8",
-    "etype_name": "央行意外鷹派（加息/縮表）",
-    "color": "#ffb020",
-    "cls": "amber",
-    "card_cls": "hot",
-    "flag": [
-     "⚡ SIGNAL EVENT",
-     "hot"
-    ],
-    "severity": "med",
-    "lat": 38.9,
-    "lng": -77.0,
-    "name": "華盛頓 · 聯儲局",
-    "title": "🟠 華盛頓 · 聯儲局 · 央行意外鷹派（加息/縮表）",
-    "loc": "📍 華盛頓 · 聯儲局",
-    "time": "12/19 03:34 HKT · ForexLive",
-    "headline": "BMO sees two Fed hikes in 2027 and wonders if bond buyers will get another crack at 5.36%",
-    "chain": [
-     "央行意外鷹派（加息/縮表）→ 實際利率升",
-     "金/成長股估值受壓、美元走強",
-     "⚠️ 日央行加息可觸發套息拆倉跨市場連鎖急跌"
-    ],
-    "if_then": "如果 鷹派落地，就 金/成長股受壓、美元強；留意日央行加息引發拆倉",
-    "assets": [
-     [
-      "📈",
-      "美債 10Y",
       "↑↑",
       "g"
      ],
      [
-      "💾",
-      "半導體",
-      "↓↓",
-      "r"
-     ],
-     [
       "🥇",
       "黃金 XAU",
-      "↓",
-      "r"
+      "↑",
+      "g"
      ],
      [
       "🥈",
       "白銀 XAG",
-      "↓",
-      "r"
+      "↑",
+      "g"
+     ],
+     [
+      "⛽",
+      "天然氣",
+      "↑",
+      "g"
      ],
      [
       "💵",
@@ -1558,17 +1222,17 @@
       "g"
      ],
      [
-      "😱",
-      "VIX 恐慌",
+      "📈",
+      "美債 10Y",
       "↑",
       "g"
      ]
     ],
-    "source": "ForexLive",
-    "url": "https://investinglive.com/forex/bmo-sees-two-fed-hikes-in-2027-and-wonders-if-bond-buyers-will-get-another-crack-at-5-36/"
+    "source": "新浪7x24",
+    "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevars1556190.d.html"
    },
    {
-    "id": 5,
+    "id": 3,
     "etype": "E6",
     "etype_name": "中美關稅升級",
     "color": "#ffb020",
@@ -1584,7 +1248,7 @@
     "name": "渥太華 · 加拿大",
     "title": "🟠 渥太華 · 加拿大 · 中美關稅升級",
     "loc": "📍 渥太華 · 加拿大",
-    "time": "12/19 05:47 HKT · CNBC",
+    "time": "12/19 05:47 HKT · CNBC World",
     "headline": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
     "chain": [
      "中美關稅升級 → 成本稅推升物價、壓縮企業利潤",
@@ -1630,8 +1294,134 @@
       "g"
      ]
     ],
-    "source": "CNBC",
+    "source": "CNBC World",
     "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html"
+   },
+   {
+    "id": 4,
+    "etype": "E8",
+    "etype_name": "央行意外鷹派（加息/縮表）",
+    "color": "#ffb020",
+    "cls": "amber",
+    "card_cls": "hot",
+    "flag": [
+     "⚡ SIGNAL EVENT",
+     "hot"
+    ],
+    "severity": "med",
+    "lat": 38.9,
+    "lng": -77.0,
+    "name": "華盛頓 · 聯儲局",
+    "title": "🟠 華盛頓 · 聯儲局 · 央行意外鷹派（加息/縮表）",
+    "loc": "📍 華盛頓 · 聯儲局",
+    "time": "12/20 22:11 HKT · 新浪7x24",
+    "headline": "国泰海通： 在收官即将收尾之际，我们建议以稳健为要 ",
+    "chain": [
+     "央行意外鷹派（加息/縮表）→ 實際利率升",
+     "金/成長股估值受壓、美元走強",
+     "⚠️ 日央行加息可觸發套息拆倉跨市場連鎖急跌"
+    ],
+    "if_then": "如果 鷹派落地，就 金/成長股受壓、美元強；留意日央行加息引發拆倉",
+    "assets": [
+     [
+      "📈",
+      "美債 10Y",
+      "↑↑",
+      "g"
+     ],
+     [
+      "💾",
+      "半導體",
+      "↓↓",
+      "r"
+     ],
+     [
+      "🥇",
+      "黃金 XAU",
+      "↓",
+      "r"
+     ],
+     [
+      "🥈",
+      "白銀 XAG",
+      "↓",
+      "r"
+     ],
+     [
+      "💵",
+      "美元 DXY",
+      "↑",
+      "g"
+     ],
+     [
+      "😱",
+      "VIX 恐慌",
+      "↑",
+      "g"
+     ]
+    ],
+    "source": "新浪7x24",
+    "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkevarn8873319.d.html"
+   },
+   {
+    "id": 5,
+    "etype": "E7",
+    "etype_name": "出口管制/金融制裁",
+    "color": "#ffb020",
+    "cls": "amber",
+    "card_cls": "hot",
+    "flag": [
+     "⚡ SIGNAL EVENT",
+     "hot"
+    ],
+    "severity": "med",
+    "lat": 38.9,
+    "lng": -77.0,
+    "name": "華盛頓 · 聯儲局",
+    "title": "🟠 華盛頓 · 聯儲局 · 出口管制/金融制裁",
+    "loc": "📍 華盛頓 · 聯儲局",
+    "time": "12/21 01:39 HKT · CNBC",
+    "headline": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+    "chain": [
+     "出口管制/金融制裁 → 被制裁板塊↓↓",
+     "國產替代受惠；貨幣體系受動搖",
+     "黃金中長線受惠（儲備多元化）"
+    ],
+    "if_then": "如果 制裁名單擴大，就 被制裁板塊急跌、國產替代受惠，金中長線受惠",
+    "assets": [
+     [
+      "🥇",
+      "黃金 XAU",
+      "↑",
+      "g"
+     ],
+     [
+      "💵",
+      "美元 DXY",
+      "↑",
+      "g"
+     ],
+     [
+      "😱",
+      "VIX 恐慌",
+      "↑",
+      "g"
+     ],
+     [
+      "🇭🇰",
+      "港股",
+      "↓",
+      "r"
+     ],
+     [
+      "💾",
+      "半導體",
+      "↓",
+      "r"
+     ]
+    ],
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
    }
   ],
   "arcs": [
@@ -1660,38 +1450,6 @@
     "etype": "E2"
    },
    {
-    "startLat": 35.7,
-    "startLng": 139.7,
-    "endLat": 40.7,
-    "endLng": -74.0,
-    "color": "#ffb020",
-    "etype": "E8"
-   },
-   {
-    "startLat": 35.7,
-    "startLng": 139.7,
-    "endLat": 51.5,
-    "endLng": -0.1,
-    "color": "#ffb020",
-    "etype": "E8"
-   },
-   {
-    "startLat": 35.7,
-    "startLng": 139.7,
-    "endLat": 22.3,
-    "endLng": 114.2,
-    "color": "#ffb020",
-    "etype": "E8"
-   },
-   {
-    "startLat": 35.7,
-    "startLng": 139.7,
-    "endLat": 1.35,
-    "endLng": 103.8,
-    "color": "#ffb020",
-    "etype": "E8"
-   },
-   {
     "startLat": 14.7,
     "startLng": 42.5,
     "endLat": 51.5,
@@ -1708,52 +1466,36 @@
     "etype": "E3"
    },
    {
-    "startLat": 38.9,
-    "startLng": -77.0,
-    "endLat": 22.3,
-    "endLng": 114.2,
-    "color": "#ffb020",
-    "etype": "E6"
-   },
-   {
-    "startLat": 38.9,
-    "startLng": -77.0,
-    "endLat": 31.2,
-    "endLng": 121.5,
-    "color": "#ffb020",
-    "etype": "E6"
-   },
-   {
-    "startLat": 38.9,
-    "startLng": -77.0,
+    "startLat": 31.5,
+    "startLng": 34.5,
     "endLat": 35.7,
     "endLng": 139.7,
     "color": "#ffb020",
-    "etype": "E6"
+    "etype": "E1"
    },
    {
-    "startLat": 38.9,
-    "startLng": -77.0,
-    "endLat": 40.7,
-    "endLng": -74.0,
-    "color": "#ffb020",
-    "etype": "E6"
-   },
-   {
-    "startLat": 38.9,
-    "startLng": -77.0,
-    "endLat": 51.5,
-    "endLng": -0.1,
-    "color": "#ffb020",
-    "etype": "E8"
-   },
-   {
-    "startLat": 38.9,
-    "startLng": -77.0,
+    "startLat": 31.5,
+    "startLng": 34.5,
     "endLat": 1.35,
     "endLng": 103.8,
     "color": "#ffb020",
-    "etype": "E8"
+    "etype": "E1"
+   },
+   {
+    "startLat": 31.5,
+    "startLng": 34.5,
+    "endLat": 50.1,
+    "endLng": 8.7,
+    "color": "#ffb020",
+    "etype": "E1"
+   },
+   {
+    "startLat": 31.5,
+    "startLng": 34.5,
+    "endLat": 51.5,
+    "endLng": -0.1,
+    "color": "#ffb020",
+    "etype": "E1"
    },
    {
     "startLat": 45.4,
@@ -1778,6 +1520,46 @@
     "endLng": 139.7,
     "color": "#ffb020",
     "etype": "E6"
+   },
+   {
+    "startLat": 45.4,
+    "startLng": -75.7,
+    "endLat": 40.7,
+    "endLng": -74.0,
+    "color": "#ffb020",
+    "etype": "E6"
+   },
+   {
+    "startLat": 38.9,
+    "startLng": -77.0,
+    "endLat": 40.7,
+    "endLng": -74.0,
+    "color": "#ffb020",
+    "etype": "E8"
+   },
+   {
+    "startLat": 38.9,
+    "startLng": -77.0,
+    "endLat": 51.5,
+    "endLng": -0.1,
+    "color": "#ffb020",
+    "etype": "E8"
+   },
+   {
+    "startLat": 38.9,
+    "startLng": -77.0,
+    "endLat": 22.3,
+    "endLng": 114.2,
+    "color": "#ffb020",
+    "etype": "E8"
+   },
+   {
+    "startLat": 38.9,
+    "startLng": -77.0,
+    "endLat": 1.35,
+    "endLng": 103.8,
+    "color": "#ffb020",
+    "etype": "E8"
    }
   ],
   "calendar": {
@@ -1785,252 +1567,48 @@
    "next48h": [],
    "all_high": [
     {
-     "title": "CPI m/m",
+     "title": "GDP m/m",
      "country": "CAD",
-     "time_hkt": "2026-12-14 21:30",
+     "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
-     "date_label": "12/14",
-     "delta_hours": -133.4,
-     "forecast": "-0.4%",
-     "previous": "0.2%",
+     "date_label": "12/23",
+     "delta_hours": 67.8,
+     "forecast": "0.2%",
+     "previous": "-0.3%",
      "impact": "High",
      "source": "ForexFactory"
     },
     {
-     "title": "Median CPI y/y",
-     "country": "CAD",
-     "time_hkt": "2026-12-14 21:30",
-     "time_hm": "21:30",
-     "date_label": "12/14",
-     "delta_hours": -133.4,
-     "forecast": "2.1%",
-     "previous": "2.0%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Trimmed CPI y/y",
-     "country": "CAD",
-     "time_hkt": "2026-12-14 21:30",
-     "time_hm": "21:30",
-     "date_label": "12/14",
-     "delta_hours": -133.4,
-     "forecast": "1.9%",
-     "previous": "1.8%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Unemployment Rate",
-     "country": "GBP",
-     "time_hkt": "2026-12-15 15:00",
-     "time_hm": "15:00",
-     "date_label": "12/15",
-     "delta_hours": -115.9,
-     "forecast": "4.6%",
-     "previous": "4.6%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Core PPI m/m",
+     "title": "Core PCE Price Index m/m",
      "country": "USD",
-     "time_hkt": "2026-12-15 21:30",
+     "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
-     "date_label": "12/15",
-     "delta_hours": -109.4,
+     "date_label": "12/23",
+     "delta_hours": 67.8,
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
      "source": "ForexFactory"
     },
     {
-     "title": "PPI m/m",
+     "title": "Final GDP q/q",
      "country": "USD",
-     "time_hkt": "2026-12-15 21:30",
+     "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
-     "date_label": "12/15",
-     "delta_hours": -109.4,
-     "forecast": "-0.1%",
-     "previous": "0.3%",
+     "date_label": "12/23",
+     "delta_hours": 67.8,
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "impact": "High",
      "source": "ForexFactory"
     },
     {
-     "title": "CPI y/y",
-     "country": "GBP",
-     "time_hkt": "2026-12-16 15:00",
-     "time_hm": "15:00",
-     "date_label": "12/16",
-     "delta_hours": -91.9,
-     "forecast": "3.7%",
-     "previous": "3.6%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Core Retail Sales m/m",
-     "country": "USD",
-     "time_hkt": "2026-12-16 21:30",
-     "time_hm": "21:30",
-     "date_label": "12/16",
-     "delta_hours": -85.4,
-     "forecast": "-0.1%",
-     "previous": "0.6%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Retail Sales m/m",
-     "country": "USD",
-     "time_hkt": "2026-12-16 21:30",
-     "time_hm": "21:30",
-     "date_label": "12/16",
-     "delta_hours": -85.4,
-     "forecast": "0.0%",
-     "previous": "0.2%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "GDP q/q",
-     "country": "NZD",
-     "time_hkt": "2026-12-17 05:45",
-     "time_hm": "05:45",
-     "date_label": "12/17",
-     "delta_hours": -77.1,
-     "forecast": "0.5%",
-     "previous": "0.2%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Employment Change",
-     "country": "AUD",
-     "time_hkt": "2026-12-17 08:30",
-     "time_hm": "08:30",
-     "date_label": "12/17",
-     "delta_hours": -74.4,
-     "forecast": "21.5K",
-     "previous": "-43.5K",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Unemployment Rate",
-     "country": "AUD",
-     "time_hkt": "2026-12-17 08:30",
-     "time_hm": "08:30",
-     "date_label": "12/17",
-     "delta_hours": -74.4,
-     "forecast": "4.9%",
-     "previous": "4.9%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Monetary Policy Summary",
-     "country": "GBP",
-     "time_hkt": "2026-12-17 20:00",
-     "time_hm": "20:00",
-     "date_label": "12/17",
-     "delta_hours": -62.9,
-     "forecast": "",
-     "previous": "",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "MPC Official Bank Rate Votes",
-     "country": "GBP",
-     "time_hkt": "2026-12-17 20:00",
-     "time_hm": "20:00",
-     "date_label": "12/17",
-     "delta_hours": -62.9,
-     "forecast": "5-0-4",
-     "previous": "9-0-0",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Official Bank Rate",
-     "country": "GBP",
-     "time_hkt": "2026-12-17 20:00",
-     "time_hm": "20:00",
-     "date_label": "12/17",
-     "delta_hours": -62.9,
-     "forecast": "4.25%",
-     "previous": "4.00%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Main Refinancing Rate",
-     "country": "EUR",
-     "time_hkt": "2026-12-17 21:15",
-     "time_hm": "21:15",
-     "date_label": "12/17",
-     "delta_hours": -61.6,
-     "forecast": "2.90%",
-     "previous": "2.65%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Monetary Policy Statement",
-     "country": "EUR",
-     "time_hkt": "2026-12-17 21:15",
-     "time_hm": "21:15",
-     "date_label": "12/17",
-     "delta_hours": -61.6,
-     "forecast": "",
-     "previous": "",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "ECB Press Conference",
-     "country": "EUR",
-     "time_hkt": "2026-12-17 21:45",
-     "time_hm": "21:45",
-     "date_label": "12/17",
-     "delta_hours": -61.1,
-     "forecast": "",
-     "previous": "",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "BOJ Policy Rate",
+     "title": "BOJ Gov Ueda Speaks",
      "country": "JPY",
-     "time_hkt": "2026-12-18 10:53",
-     "time_hm": "10:53",
-     "date_label": "12/18",
-     "delta_hours": -48.0,
-     "forecast": "<1.50%",
-     "previous": "<1.25%",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "Monetary Policy Statement",
-     "country": "JPY",
-     "time_hkt": "2026-12-18 10:53",
-     "time_hm": "10:53",
-     "date_label": "12/18",
-     "delta_hours": -48.0,
-     "forecast": "",
-     "previous": "",
-     "impact": "High",
-     "source": "ForexFactory"
-    },
-    {
-     "title": "BOJ Press Conference",
-     "country": "JPY",
-     "time_hkt": "2026-12-18 14:30",
-     "time_hm": "14:30",
-     "date_label": "12/18",
-     "delta_hours": -44.4,
+     "time_hkt": "2026-12-24 09:05",
+     "time_hm": "09:05",
+     "date_label": "12/24",
+     "delta_hours": 79.4,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -2212,7 +1790,7 @@
    },
    {
     "cat": "core",
-    "txt": "金 $3,657、金銀比 85.3，油 $81.6",
+    "txt": "金 $3,657、金銀比 85.3，油 $81.2",
     "ifthen": "如果 金銀比跌穿長期中位，就 白銀轉強，XAG EA 留意加倉",
     "tags": [
      "🥇金 ↑0.0%"
@@ -2223,10 +1801,10 @@
    },
    {
     "cat": "temp",
-    "txt": "風險溫度 23 分🟢進攻模式",
+    "txt": "風險溫度 28 分🟢進攻模式",
     "ifthen": "如果 VIX（17.4）升穿 20，就 暫停高 beta 持倉；分數>80 即時全停 EA",
     "tags": [
-     "🟢 23/100"
+     "🟢 28/100"
     ],
     "no": "BRIEF // 03",
     "color": "#9d8cff",
@@ -2234,11 +1812,11 @@
    },
    {
     "cat": "geo",
-    "txt": "東京 · 日銀：Morning Kickstart: BOJ hikes rates, the US",
-    "ifthen": "如果 鷹派落地，就 金/成長股受壓、美元強；留意日央行加息引發拆倉",
+    "txt": "紅海 · 曼德海峽：Houthis Claim Attacks on Two Saudi Oil Ref",
+    "ifthen": "如果 繞道持續逾兩週，就 航運股續強、零售成本壓力浮現，TEX 留意出貨指引",
     "tags": [
-     "📈 ↑↑",
-     "💾 ↓↓"
+     "🛢️ ↑",
+     "🚢 ↑"
     ],
     "no": "BRIEF // 04",
     "color": "#2dd4ff",
@@ -2246,30 +1824,6 @@
    }
   ],
   "feed": [
-   {
-    "time_hm": "12/18 21:22",
-    "source": "ForexLive",
-    "title": "Morning Kickstart: BOJ hikes rates, the USD is mixed and stocks mixed too",
-    "url": "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/",
-    "theme": "macro",
-    "is_event": true
-   },
-   {
-    "time_hm": "12/18 21:48",
-    "source": "ForexLive",
-    "title": "Williams says policy needs to be more restrictive as demand becomes the \"new thing\" for inflation",
-    "url": "https://investinglive.com/central-banks/williams-says-policy-needs-to-be-more-restrictive-as-demand-becomes-the-new-thing-for-inflation/",
-    "theme": "stock",
-    "is_event": true
-   },
-   {
-    "time_hm": "12/19 03:34",
-    "source": "ForexLive",
-    "title": "BMO sees two Fed hikes in 2027 and wonders if bond buyers will get another crack at 5.36%",
-    "url": "https://investinglive.com/forex/bmo-sees-two-fed-hikes-in-2027-and-wonders-if-bond-buyers-will-get-another-crack-at-5-36/",
-    "theme": "macro",
-    "is_event": true
-   },
    {
     "time_hm": "12/19 04:06",
     "source": "CNBC World",
@@ -2288,10 +1842,34 @@
    },
    {
     "time_hm": "12/19 05:47",
-    "source": "CNBC",
+    "source": "CNBC World",
     "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
     "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
     "theme": "stock",
+    "is_event": true
+   },
+   {
+    "time_hm": "12/20 22:11",
+    "source": "新浪7x24",
+    "title": "国泰海通： 在收官即将收尾之际，我们建议以稳健为要 ",
+    "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkevarn8873319.d.html",
+    "theme": "stock",
+    "is_event": true
+   },
+   {
+    "time_hm": "12/21 00:16",
+    "source": "新浪7x24",
+    "title": "以色列媒体：作为以色列国防军摧毁加沙地带基础设施行动的一部分，加沙边境地区居民未来数小时内将听到爆炸声。",
+    "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevars1556190.d.html",
+    "theme": "stock",
+    "is_event": true
+   },
+   {
+    "time_hm": "12/21 01:39",
+    "source": "CNBC",
+    "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "theme": "semi",
     "is_event": true
    },
    {
@@ -2573,18 +2151,18 @@
    "fred": "FAIL",
    "sina_quotes": "OK · 5 品種（備援）",
    "forexfactory": "OK · 未來24h 0 個 High 事件",
-   "gdelt": "OK · 15 條"
+   "gdelt": "SKIP/FAIL（RSS 補頂）"
   },
   "event_counts": {
-   "E1": 4,
-   "E2": 3,
-   "E3": 2,
+   "E1": 5,
+   "E2": 2,
+   "E3": 3,
    "E4": 0,
    "E5": 0,
-   "E6": 2,
-   "E7": 4,
+   "E6": 1,
+   "E7": 5,
    "E8": 2,
-   "E9": 0,
+   "E9": 1,
    "E10": 0,
    "E11": 0,
    "E12": 0
