@@ -1,14 +1,14 @@
 {
  "bundle": {
-  "collected_at": "2026-12-25T11:54:35.903570+08:00",
-  "collected_at_hkt": "2026-12-25 11:54 HKT",
+  "collected_at": "2026-12-26T03:16:00.521783+08:00",
+  "collected_at_hkt": "2026-12-26 03:16 HKT",
   "sources_status": {
    "cnbc": "OK · 16 符號",
    "tencent_us": "OK · 6 隻美股（覆蓋 CNBC）",
    "fred": "FAIL",
    "sina_quotes": "OK · 5 品種（備援）",
    "forexfactory": "OK · 未來24h 0 個 High 事件",
-   "gdelt": "SKIP/FAIL（RSS 補頂）"
+   "gdelt": "OK · 10 條"
   },
   "quotes": {
    "VIX": {
@@ -16,15 +16,15 @@
     "key": "VIX",
     "name": "CBOE Volatility Index",
     "last": 14.82,
-    "change": -0.86,
-    "change_pct": -5.48,
-    "prev_close": 15.68,
-    "open": 15.68,
-    "high": 15.69,
-    "low": 14.69,
+    "change": null,
+    "change_pct": null,
+    "prev_close": 14.82,
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "1:15 PM EST",
+    "last_timedate": "12/24/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -91,12 +91,12 @@
     "change": null,
     "change_pct": null,
     "prev_close": 3639.45,
-    "open": 3634.46,
-    "high": 3661.89,
-    "low": 3626.27,
+    "open": 3639.45,
+    "high": 3639.45,
+    "low": 3639.45,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "7:11 PM EST",
+    "last_timedate": "1:24 AM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -132,7 +132,7 @@
     "low": 3621.4,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "7:06 PM EST",
+    "last_timedate": "12/24/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -150,7 +150,7 @@
     "low": 80.24,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "7:06 PM EST",
+    "last_timedate": "12/24/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -168,7 +168,7 @@
     "low": 41.85,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "7:06 PM EST",
+    "last_timedate": "12/24/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -186,7 +186,7 @@
     "low": 77.28,
     "real_time": true,
     "mkt_status": "POST_MKT",
-    "last_timedate": "1:10 PM EST",
+    "last_timedate": "12/24/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -195,16 +195,16 @@
     "symbol": "BTC.CM=",
     "key": "BTC",
     "name": "Bitcoin/USD Coin Metrics",
-    "last": 49367.1,
-    "change": 2230.91,
-    "change_pct": 4.73,
-    "prev_close": 47136.19,
-    "open": 47139.9,
-    "high": 49926.16,
-    "low": 46801.46,
+    "last": 49383.63,
+    "change": 989.81,
+    "change_pct": 2.05,
+    "prev_close": 48393.82,
+    "open": 48551.55,
+    "high": 50652.24,
+    "low": 48392.88,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "10:54 PM EST",
+    "last_timedate": "2:15 PM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -324,15 +324,15 @@
     "key": "VIX",
     "name": "CBOE Volatility Index",
     "last": 14.82,
-    "change": -0.86,
-    "change_pct": -5.48,
-    "prev_close": 15.68,
-    "open": 15.68,
-    "high": 15.69,
-    "low": 14.69,
+    "change": null,
+    "change_pct": null,
+    "prev_close": 14.82,
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "1:15 PM EST",
+    "last_timedate": "12/24/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -399,12 +399,12 @@
     "change": null,
     "change_pct": null,
     "prev_close": 3639.45,
-    "open": 3634.46,
-    "high": 3661.89,
-    "low": 3626.27,
+    "open": 3639.45,
+    "high": 3639.45,
+    "low": 3639.45,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "7:11 PM EST",
+    "last_timedate": "1:24 AM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -440,7 +440,7 @@
     "low": 3621.4,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "7:06 PM EST",
+    "last_timedate": "12/24/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -458,7 +458,7 @@
     "low": 80.24,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "7:06 PM EST",
+    "last_timedate": "12/24/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -476,7 +476,7 @@
     "low": 41.85,
     "real_time": false,
     "mkt_status": "REG_MKT",
-    "last_timedate": "7:06 PM EST",
+    "last_timedate": "12/24/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -494,7 +494,7 @@
     "low": 77.28,
     "real_time": true,
     "mkt_status": "POST_MKT",
-    "last_timedate": "1:10 PM EST",
+    "last_timedate": "12/24/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -503,16 +503,16 @@
     "symbol": "BTC.CM=",
     "key": "BTC",
     "name": "Bitcoin/USD Coin Metrics",
-    "last": 49367.1,
-    "change": 2230.91,
-    "change_pct": 4.73,
-    "prev_close": 47136.19,
-    "open": 47139.9,
-    "high": 49926.16,
-    "low": 46801.46,
+    "last": 49383.63,
+    "change": 989.81,
+    "change_pct": 2.05,
+    "prev_close": 48393.82,
+    "open": 48551.55,
+    "high": 50652.24,
+    "low": 48392.88,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "10:54 PM EST",
+    "last_timedate": "2:15 PM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -530,7 +530,7 @@
     "low": 272.99,
     "real_time": true,
     "mkt_status": "POST_MKT",
-    "last_timedate": "1:10 PM EST",
+    "last_timedate": "12/24/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -548,7 +548,7 @@
     "low": 43.25,
     "real_time": true,
     "mkt_status": "POST_MKT",
-    "last_timedate": "1:10 PM EST",
+    "last_timedate": "12/24/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -566,7 +566,7 @@
     "low": 59.41,
     "real_time": true,
     "mkt_status": "POST_MKT",
-    "last_timedate": "1:10 PM EST",
+    "last_timedate": "12/24/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -584,7 +584,7 @@
     "low": 194.98,
     "real_time": true,
     "mkt_status": "POST_MKT",
-    "last_timedate": "1:10 PM EST",
+    "last_timedate": "12/24/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -602,7 +602,7 @@
     "low": 231.08,
     "real_time": true,
     "mkt_status": "POST_MKT",
-    "last_timedate": "1:00 PM EST",
+    "last_timedate": "12/24/26 EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -764,7 +764,7 @@
      "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
      "date_label": "12/23",
-     "delta_hours": -38.4,
+     "delta_hours": -53.8,
      "forecast": "0.2%",
      "previous": "-0.3%",
      "impact": "High",
@@ -776,7 +776,7 @@
      "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
      "date_label": "12/23",
-     "delta_hours": -38.4,
+     "delta_hours": -53.8,
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -788,7 +788,7 @@
      "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
      "date_label": "12/23",
-     "delta_hours": -38.4,
+     "delta_hours": -53.8,
      "forecast": "4.3%",
      "previous": "4.3%",
      "impact": "High",
@@ -800,7 +800,7 @@
      "time_hkt": "2026-12-24 11:44",
      "time_hm": "11:44",
      "date_label": "12/24",
-     "delta_hours": -24.2,
+     "delta_hours": -39.5,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -808,27 +808,27 @@
     }
    ]
   },
-  "elapsed_sec": 244.2
+  "elapsed_sec": 253.8
  },
  "dash_data": {
-  "generated_iso": "2026-12-25T11:54:35.894133+08:00",
-  "date_str": "2026-12-25",
+  "generated_iso": "2026-12-26T03:16:00.510280+08:00",
+  "date_str": "2026-12-26",
   "date_parts": {
    "y": 2026,
    "m": 12,
-   "d": 25
+   "d": 26
   },
-  "weekday": "星期五",
+  "weekday": "星期六",
   "edition": "evening",
   "edition_label": "晚間版",
   "quotes": {
    "VIX": {
     "last": 14.82,
-    "change_pct": -5.48,
+    "change_pct": null,
     "change_bp": null,
-    "prev_close": 15.68,
-    "high": 15.69,
-    "low": 14.69,
+    "prev_close": 14.82,
+    "high": 0.0,
+    "low": 0.0,
     "mkt_status": "REG_MKT"
    },
    "DXY": {
@@ -863,8 +863,8 @@
     "change_pct": null,
     "change_bp": null,
     "prev_close": 3639.45,
-    "high": 3661.89,
-    "low": 3626.27,
+    "high": 3639.45,
+    "low": 3639.45,
     "mkt_status": "REG_MKT"
    },
    "XAG": {
@@ -913,12 +913,12 @@
     "mkt_status": "POST_MKT"
    },
    "BTC": {
-    "last": 49367.1,
-    "change_pct": 4.73,
+    "last": 49383.63,
+    "change_pct": 2.05,
     "change_bp": null,
-    "prev_close": 47136.19,
-    "high": 49926.16,
-    "low": 46801.46,
+    "prev_close": 48393.82,
+    "high": 50652.24,
+    "low": 48392.88,
     "mkt_status": "REG_MKT"
    },
    "VEEV": {
@@ -977,7 +977,7 @@
    }
   },
   "thermo": {
-   "total": 18,
+   "total": 26,
    "regime": "risk-on",
    "regime_icon": "🟢",
    "regime_label": "進攻模式",
@@ -987,10 +987,10 @@
      "label": "VIX 恐慌",
      "weight": 25,
      "value": 14.82,
-     "chg": -5.48,
+     "chg": 0.0,
      "chg_unit": "%",
-     "score": 0,
-     "note": "VIX 低位或單日下跌，風險情緒平穩"
+     "score": 8,
+     "note": "VIX 13-18，溫和"
     },
     {
      "key": "US10Y",
@@ -1016,8 +1016,8 @@
      "key": "BTC",
      "label": "比特幣",
      "weight": 15,
-     "value": 49367.1,
-     "chg": 4.73,
+     "value": 49383.63,
+     "chg": 2.05,
      "chg_unit": "%",
      "score": 0,
      "note": "BTC 單日漲 >1%，高 beta 風險偏好強"
@@ -1053,7 +1053,7 @@
      "note": "油 ±1.5% 以內"
     }
    ],
-   "needle_pct": 18
+   "needle_pct": 26
   },
   "regime_sub": "RISK-ON · EA 正常運行，趨勢策略順風",
   "events": [
@@ -1125,8 +1125,8 @@
    },
    {
     "id": 1,
-    "etype": "E8",
-    "etype_name": "央行意外鷹派（加息/縮表）",
+    "etype": "E1",
+    "etype_name": "中東武裝衝突升級",
     "color": "#ffb020",
     "cls": "amber",
     "card_cls": "hot",
@@ -1135,43 +1135,43 @@
      "hot"
     ],
     "severity": "med",
-    "lat": 38.9,
-    "lng": -77.0,
-    "name": "華盛頓 · 聯儲局",
-    "title": "🟠 華盛頓 · 聯儲局 · 央行意外鷹派（加息/縮表）",
-    "loc": "📍 華盛頓 · 聯儲局",
-    "time": "12/24 05:02 HKT · CNBC",
-    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns chall",
+    "lat": 31.5,
+    "lng": 34.5,
+    "name": "中東 · 伊朗/以色列",
+    "title": "🟠 中東 · 伊朗/以色列 · 中東武裝衝突升級",
+    "loc": "📍 中東 · 伊朗/以色列",
+    "time": "12/26 00:34 HKT · 新浪7x24",
+    "headline": "以军证实一名以色列士兵“极有可能”死于以色列空袭，以军总参谋长发声",
     "chain": [
-     "央行意外鷹派（加息/縮表）→ 實際利率升",
-     "金/成長股估值受壓、美元走強",
-     "⚠️ 日央行加息可觸發套息拆倉跨市場連鎖急跌"
+     "中東交火升級 → 原油供應中斷風險定價",
+     "油價急升 → 通脹預期升溫、美債息升",
+     "避險資金湧入金銀，VIX 抬頭"
     ],
-    "if_then": "如果 鷹派落地，就 金/成長股受壓、美元強；留意日央行加息引發拆倉",
+    "if_then": "如果 72h 內進一步升級，就 油價風險溢價擴大、XAU 加倉；否則溢價通常回吐一半以上",
     "assets": [
      [
-      "📈",
-      "美債 10Y",
+      "🛢️",
+      "WTI 原油",
       "↑↑",
       "g"
      ],
      [
-      "💾",
-      "半導體",
-      "↓↓",
-      "r"
-     ],
-     [
       "🥇",
       "黃金 XAU",
-      "↓",
-      "r"
+      "↑",
+      "g"
      ],
      [
       "🥈",
       "白銀 XAG",
-      "↓",
-      "r"
+      "↑",
+      "g"
+     ],
+     [
+      "⛽",
+      "天然氣",
+      "↑",
+      "g"
      ],
      [
       "💵",
@@ -1180,14 +1180,14 @@
       "g"
      ],
      [
-      "😱",
-      "VIX 恐慌",
+      "📈",
+      "美債 10Y",
       "↑",
       "g"
      ]
     ],
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html"
+    "source": "新浪7x24",
+    "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfknhk0790557.d.html"
    },
    {
     "id": 2,
@@ -1450,36 +1450,36 @@
     "etype": "E2"
    },
    {
-    "startLat": 38.9,
-    "startLng": -77.0,
-    "endLat": 40.7,
-    "endLng": -74.0,
+    "startLat": 31.5,
+    "startLng": 34.5,
+    "endLat": 35.7,
+    "endLng": 139.7,
     "color": "#ffb020",
-    "etype": "E8"
+    "etype": "E1"
    },
    {
-    "startLat": 38.9,
-    "startLng": -77.0,
-    "endLat": 51.5,
-    "endLng": -0.1,
-    "color": "#ffb020",
-    "etype": "E8"
-   },
-   {
-    "startLat": 38.9,
-    "startLng": -77.0,
-    "endLat": 22.3,
-    "endLng": 114.2,
-    "color": "#ffb020",
-    "etype": "E8"
-   },
-   {
-    "startLat": 38.9,
-    "startLng": -77.0,
+    "startLat": 31.5,
+    "startLng": 34.5,
     "endLat": 1.35,
     "endLng": 103.8,
     "color": "#ffb020",
-    "etype": "E8"
+    "etype": "E1"
+   },
+   {
+    "startLat": 31.5,
+    "startLng": 34.5,
+    "endLat": 50.1,
+    "endLng": 8.7,
+    "color": "#ffb020",
+    "etype": "E1"
+   },
+   {
+    "startLat": 31.5,
+    "startLng": 34.5,
+    "endLat": 51.5,
+    "endLng": -0.1,
+    "color": "#ffb020",
+    "etype": "E1"
    },
    {
     "startLat": 50.5,
@@ -1544,6 +1544,30 @@
     "endLng": 103.8,
     "color": "#ffb020",
     "etype": "E8"
+   },
+   {
+    "startLat": 38.9,
+    "startLng": -77.0,
+    "endLat": 40.7,
+    "endLng": -74.0,
+    "color": "#ffb020",
+    "etype": "E7"
+   },
+   {
+    "startLat": 38.9,
+    "startLng": -77.0,
+    "endLat": 51.5,
+    "endLng": -0.1,
+    "color": "#ffb020",
+    "etype": "E7"
+   },
+   {
+    "startLat": 38.9,
+    "startLng": -77.0,
+    "endLat": 22.3,
+    "endLng": 114.2,
+    "color": "#ffb020",
+    "etype": "E7"
    }
   ],
   "calendar": {
@@ -1556,7 +1580,7 @@
      "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
      "date_label": "12/23",
-     "delta_hours": -38.4,
+     "delta_hours": -53.8,
      "forecast": "0.2%",
      "previous": "-0.3%",
      "impact": "High",
@@ -1568,7 +1592,7 @@
      "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
      "date_label": "12/23",
-     "delta_hours": -38.4,
+     "delta_hours": -53.8,
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -1580,7 +1604,7 @@
      "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
      "date_label": "12/23",
-     "delta_hours": -38.4,
+     "delta_hours": -53.8,
      "forecast": "4.3%",
      "previous": "4.3%",
      "impact": "High",
@@ -1592,7 +1616,7 @@
      "time_hkt": "2026-12-24 11:44",
      "time_hm": "11:44",
      "date_label": "12/24",
-     "delta_hours": -24.2,
+     "delta_hours": -39.5,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1613,8 +1637,8 @@
     "last": 3639.45,
     "change_pct": null,
     "prev_close": 3639.45,
-    "high": 3661.89,
-    "low": 3626.27,
+    "high": 3639.45,
+    "low": 3639.45,
     "cost_price": null,
     "pnl_cost_pct": null,
     "attrib": "",
@@ -1785,10 +1809,10 @@
    },
    {
     "cat": "temp",
-    "txt": "風險溫度 18 分🟢進攻模式",
+    "txt": "風險溫度 26 分🟢進攻模式",
     "ifthen": "如果 VIX（14.8）升穿 20，就 暫停高 beta 持倉；分數>80 即時全停 EA",
     "tags": [
-     "🟢 18/100"
+     "🟢 26/100"
     ],
     "no": "BRIEF // 03",
     "color": "#9d8cff",
@@ -1796,11 +1820,11 @@
    },
    {
     "cat": "geo",
-    "txt": "華盛頓 · 聯儲局：Bitcoin's four-year cycle faces a major te",
-    "ifthen": "如果 鷹派落地，就 金/成長股受壓、美元強；留意日央行加息引發拆倉",
+    "txt": "中東 · 伊朗/以色列：以军证实一名以色列士兵“极有可能”死于以色列空袭，以军总参谋长发声",
+    "ifthen": "如果 72h 內進一步升級，就 油價風險溢價擴大、XAU 加倉；否則溢價通常回吐一半以上",
     "tags": [
-     "📈 ↑↑",
-     "💾 ↓↓"
+     "🛢️ ↑↑",
+     "🥇 ↑"
     ],
     "no": "BRIEF // 04",
     "color": "#2dd4ff",
@@ -1814,14 +1838,6 @@
     "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
     "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
     "theme": "stock",
-    "is_event": true
-   },
-   {
-    "time_hm": "12/24 05:02",
-    "source": "CNBC",
-    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-    "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-    "theme": "crypto",
     "is_event": true
    },
    {
@@ -1854,6 +1870,14 @@
     "title": "Trump says he will sign sweeping chip export controls. US stocks move lower",
     "url": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
     "theme": "semi",
+    "is_event": true
+   },
+   {
+    "time_hm": "12/26 00:34",
+    "source": "新浪7x24",
+    "title": "以军证实一名以色列士兵“极有可能”死于以色列空袭，以军总参谋长发声",
+    "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfknhk0790557.d.html",
+    "theme": "stock",
     "is_event": true
    },
    {
@@ -2135,21 +2159,21 @@
    "fred": "FAIL",
    "sina_quotes": "OK · 5 品種（備援）",
    "forexfactory": "OK · 未來24h 0 個 High 事件",
-   "gdelt": "SKIP/FAIL（RSS 補頂）"
+   "gdelt": "OK · 10 條"
   },
   "event_counts": {
-   "E1": 0,
+   "E1": 3,
    "E2": 1,
-   "E3": 2,
-   "E4": 0,
-   "E5": 2,
+   "E3": 1,
+   "E4": 1,
+   "E5": 1,
    "E6": 1,
-   "E7": 2,
-   "E8": 2,
+   "E7": 1,
+   "E8": 3,
    "E9": 0,
    "E10": 0,
    "E11": 0,
-   "E12": 3
+   "E12": 4
   },
   "market_corr": {
    "generated": "2026-09-03 04:39 HKT",
