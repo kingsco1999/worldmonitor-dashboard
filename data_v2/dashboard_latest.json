@@ -1,14 +1,14 @@
 {
  "bundle": {
-  "collected_at": "2026-12-27T01:59:37.612130+08:00",
-  "collected_at_hkt": "2026-12-27 01:59 HKT",
+  "collected_at": "2026-12-27T11:30:46.708607+08:00",
+  "collected_at_hkt": "2026-12-27 11:30 HKT",
   "sources_status": {
    "cnbc": "OK · 16 符號",
    "tencent_us": "OK · 6 隻美股（覆蓋 CNBC）",
    "fred": "FAIL",
    "sina_quotes": "OK · 5 品種（備援）",
    "forexfactory": "OK · 未來24h 0 個 High 事件",
-   "gdelt": "OK · 12 條"
+   "gdelt": "SKIP/FAIL（RSS 補頂）"
   },
   "quotes": {
    "VIX": {
@@ -96,7 +96,7 @@
     "low": 3639.45,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "2:03 AM EST",
+    "last_timedate": "7:11 PM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -195,16 +195,16 @@
     "symbol": "BTC.CM=",
     "key": "BTC",
     "name": "Bitcoin/USD Coin Metrics",
-    "last": 49339.28,
-    "change": -10.41,
-    "change_pct": -0.02,
+    "last": 49208.72,
+    "change": -140.97,
+    "change_pct": -0.29,
     "prev_close": 49349.69,
     "open": 49365.47,
     "high": 50212.05,
     "low": 48642.28,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "12:59 PM EST",
+    "last_timedate": "10:30 PM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -404,7 +404,7 @@
     "low": 3639.45,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "2:03 AM EST",
+    "last_timedate": "7:11 PM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -503,16 +503,16 @@
     "symbol": "BTC.CM=",
     "key": "BTC",
     "name": "Bitcoin/USD Coin Metrics",
-    "last": 49339.28,
-    "change": -10.41,
-    "change_pct": -0.02,
+    "last": 49208.72,
+    "change": -140.97,
+    "change_pct": -0.29,
     "prev_close": 49349.69,
     "open": 49365.47,
     "high": 50212.05,
     "low": 48642.28,
     "real_time": true,
     "mkt_status": "REG_MKT",
-    "last_timedate": "12:59 PM EST",
+    "last_timedate": "10:30 PM EST",
     "currency": "USD",
     "source": "CNBC",
     "change_bp": null
@@ -764,7 +764,7 @@
      "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
      "date_label": "12/23",
-     "delta_hours": -76.5,
+     "delta_hours": -86.0,
      "forecast": "0.2%",
      "previous": "-0.3%",
      "impact": "High",
@@ -776,7 +776,7 @@
      "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
      "date_label": "12/23",
-     "delta_hours": -76.5,
+     "delta_hours": -86.0,
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -788,7 +788,7 @@
      "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
      "date_label": "12/23",
-     "delta_hours": -76.5,
+     "delta_hours": -86.0,
      "forecast": "4.3%",
      "previous": "4.3%",
      "impact": "High",
@@ -800,7 +800,7 @@
      "time_hkt": "2026-12-24 11:44",
      "time_hm": "11:44",
      "date_label": "12/24",
-     "delta_hours": -62.3,
+     "delta_hours": -71.8,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -808,10 +808,10 @@
     }
    ]
   },
-  "elapsed_sec": 263.4
+  "elapsed_sec": 254.5
  },
  "dash_data": {
-  "generated_iso": "2026-12-27T01:59:37.577499+08:00",
+  "generated_iso": "2026-12-27T11:30:46.699618+08:00",
   "date_str": "2026-12-27",
   "date_parts": {
    "y": 2026,
@@ -913,8 +913,8 @@
     "mkt_status": "POST_MKT"
    },
    "BTC": {
-    "last": 49339.28,
-    "change_pct": -0.02,
+    "last": 49208.72,
+    "change_pct": -0.29,
     "change_bp": null,
     "prev_close": 49349.69,
     "high": 50212.05,
@@ -1016,8 +1016,8 @@
      "key": "BTC",
      "label": "比特幣",
      "weight": 15,
-     "value": 49339.28,
-     "chg": -0.02,
+     "value": 49208.72,
+     "chg": -0.29,
      "chg_unit": "%",
      "score": 5,
      "note": "BTC ±1% 以內，橫行"
@@ -1059,72 +1059,6 @@
   "events": [
    {
     "id": 0,
-    "etype": "E2",
-    "etype_name": "霍爾木茲/海灣航道封鎖",
-    "color": "#ff4d6d",
-    "cls": "red",
-    "card_cls": "sw",
-    "flag": [
-     "🦢 BLACK SWAN",
-     "sw"
-    ],
-    "severity": "high",
-    "lat": 26.6,
-    "lng": 56.3,
-    "name": "霍爾木茲海峽",
-    "title": "🔴 霍爾木茲海峽 · 霍爾木茲/海灣航道封鎖",
-    "loc": "📍 霍爾木茲海峽",
-    "time": "12/26 14:30 HKT · GDELT/baomoi.com",
-    "headline": "Iran tạo điều kiện đặc biệt cho tàu Trung Quốc qua Eo biển Hormuz",
-    "chain": [
-     "霍爾木茲通行受阻 → 全球約 20% 石油海運受威脅",
-     "供應休克 → 油價↑↑、航運保險費飆升",
-     "滯脹交易 → 新興市場貨幣貶、風險資產跌"
-    ],
-    "if_then": "如果 海峽 48h 內未恢復通行，就 WTI 見 $90 並帶動金銀破位，收緊風險倉",
-    "assets": [
-     [
-      "🛢️",
-      "WTI 原油",
-      "↑↑",
-      "g"
-     ],
-     [
-      "⛽",
-      "天然氣",
-      "↑↑",
-      "g"
-     ],
-     [
-      "🚢",
-      "航運",
-      "↑↑",
-      "g"
-     ],
-     [
-      "🥇",
-      "黃金 XAU",
-      "↑",
-      "g"
-     ],
-     [
-      "💵",
-      "美元 DXY",
-      "↑",
-      "g"
-     ],
-     [
-      "📈",
-      "美債 10Y",
-      "↑",
-      "g"
-     ]
-    ],
-    "source": "GDELT/baomoi.com",
-    "url": "https://baomoi.com/iran-tao-dieu-kien-dac-biet-cho-tau-trung-quoc-qua-eo-bien-hormuz-c56853583.epi"
-   },
-   {
-    "id": 1,
     "etype": "E1",
     "etype_name": "中東武裝衝突升級",
     "color": "#ffb020",
@@ -1140,8 +1074,8 @@
     "name": "中東 · 伊朗/以色列",
     "title": "🟠 中東 · 伊朗/以色列 · 中東武裝衝突升級",
     "loc": "📍 中東 · 伊朗/以色列",
-    "time": "12/27 01:27 HKT · 新浪7x24",
-    "headline": "以色列军方表示，已在加沙地带打击一名哈马斯高级官员。",
+    "time": "12/27 10:01 HKT · 新浪7x24",
+    "headline": "以色列特拉维夫反政府示威骚乱已致123人受伤",
     "chain": [
      "中東交火升級 → 原油供應中斷風險定價",
      "油價急升 → 通脹預期升溫、美債息升",
@@ -1187,10 +1121,10 @@
      ]
     ],
     "source": "新浪7x24",
-    "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnvpx6271623.d.html"
+    "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfpstm5387376.d.html"
    },
    {
-    "id": 2,
+    "id": 1,
     "etype": "E3",
     "etype_name": "紅海/蘇伊士航道中斷",
     "color": "#ffb020",
@@ -1206,8 +1140,8 @@
     "name": "紅海 · 曼德海峽",
     "title": "🟠 紅海 · 曼德海峽 · 紅海/蘇伊士航道中斷",
     "loc": "📍 紅海 · 曼德海峽",
-    "time": "12/26 23:49 HKT · 新浪7x24",
-    "headline": "沙特称拦截胡塞武装导弹 碎片坠落致2死24伤",
+    "time": "12/27 11:22 HKT · 新浪7x24",
+    "headline": "胡塞武装驻德黑兰大使声称，该组织已控制也门塔伊兹省99%的地区。",
     "chain": [
      "紅海船隻遇襲 → 航運繞道好望角（+10-14 日）",
      "集裝箱運價攀升 → 供應鏈成本轉嫁",
@@ -1229,167 +1163,11 @@
      ]
     ],
     "source": "新浪7x24",
-    "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnvpq6305869.d.html"
-   },
-   {
-    "id": 3,
-    "etype": "E12",
-    "etype_name": "停火/地緣降級",
-    "color": "#2dd4ff",
-    "cls": "cyan",
-    "card_cls": "cb",
-    "flag": [
-     "🏛️ WATCH",
-     "cb"
-    ],
-    "severity": "ref",
-    "lat": 39.9,
-    "lng": 116.4,
-    "name": "北京",
-    "title": "🔵 北京 · 停火/地緣降級",
-    "loc": "📍 北京",
-    "time": "12/25 03:56 HKT · ForexLive",
-    "headline": "US stocks close early on Christmas Eve but not without a few gifts for the bulls",
-    "chain": [
-     "停火/地緣降級 → 避險溢價回吐",
-     "油金回落、航運風險降",
-     "風險資產反彈、BTC 回升"
-    ],
-    "if_then": "如果 停火破裂再升級，就 強度升一級，避險交易重啟",
-    "assets": [
-     [
-      "🥇",
-      "黃金 XAU",
-      "↓",
-      "r"
-     ],
-     [
-      "🛢️",
-      "WTI 原油",
-      "↓",
-      "r"
-     ],
-     [
-      "⛽",
-      "天然氣",
-      "↓",
-      "r"
-     ],
-     [
-      "😱",
-      "VIX 恐慌",
-      "↓",
-      "r"
-     ],
-     [
-      "🇺🇸",
-      "美股",
-      "↑",
-      "g"
-     ],
-     [
-      "🇭🇰",
-      "港股",
-      "↑",
-      "g"
-     ]
-    ],
-    "source": "ForexLive",
-    "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
-   },
-   {
-    "id": 4,
-    "etype": "E12",
-    "etype_name": "停火/地緣降級",
-    "color": "#2dd4ff",
-    "cls": "cyan",
-    "card_cls": "cb",
-    "flag": [
-     "🏛️ WATCH",
-     "cb"
-    ],
-    "severity": "ref",
-    "lat": 31.5,
-    "lng": 34.5,
-    "name": "中東 · 伊朗/以色列",
-    "title": "🔵 中東 · 伊朗/以色列 · 停火/地緣降級",
-    "loc": "📍 中東 · 伊朗/以色列",
-    "time": "12/27 00:12 HKT · 新浪7x24",
-    "headline": "俄罗斯在停火结束后对乌克兰发动导弹袭击。",
-    "chain": [
-     "停火/地緣降級 → 避險溢價回吐",
-     "油金回落、航運風險降",
-     "風險資產反彈、BTC 回升"
-    ],
-    "if_then": "如果 停火破裂再升級，就 強度升一級，避險交易重啟",
-    "assets": [
-     [
-      "🥇",
-      "黃金 XAU",
-      "↓",
-      "r"
-     ],
-     [
-      "🛢️",
-      "WTI 原油",
-      "↓",
-      "r"
-     ],
-     [
-      "⛽",
-      "天然氣",
-      "↓",
-      "r"
-     ],
-     [
-      "😱",
-      "VIX 恐慌",
-      "↓",
-      "r"
-     ],
-     [
-      "🇺🇸",
-      "美股",
-      "↑",
-      "g"
-     ],
-     [
-      "🇭🇰",
-      "港股",
-      "↑",
-      "g"
-     ]
-    ],
-    "source": "新浪7x24",
-    "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnvpq6316251.d.html"
+    "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfpwzp0810564.d.html"
    }
   ],
   "arcs": [
    {
-    "startLat": 26.6,
-    "startLng": 56.3,
-    "endLat": 35.7,
-    "endLng": 139.7,
-    "color": "#ff4d6d",
-    "etype": "E2"
-   },
-   {
-    "startLat": 26.6,
-    "startLng": 56.3,
-    "endLat": 1.35,
-    "endLng": 103.8,
-    "color": "#ff4d6d",
-    "etype": "E2"
-   },
-   {
-    "startLat": 26.6,
-    "startLng": 56.3,
-    "endLat": 50.1,
-    "endLng": 8.7,
-    "color": "#ff4d6d",
-    "etype": "E2"
-   },
-   {
     "startLat": 31.5,
     "startLng": 34.5,
     "endLat": 35.7,
@@ -1438,28 +1216,20 @@
     "etype": "E3"
    },
    {
-    "startLat": 39.9,
-    "startLng": 116.4,
-    "endLat": 51.5,
-    "endLng": -0.1,
-    "color": "#2dd4ff",
-    "etype": "E12"
-   },
-   {
-    "startLat": 39.9,
-    "startLng": 116.4,
-    "endLat": 40.7,
-    "endLng": -74.0,
-    "color": "#2dd4ff",
-    "etype": "E12"
-   },
-   {
     "startLat": 31.5,
     "startLng": 34.5,
     "endLat": 40.7,
     "endLng": -74.0,
-    "color": "#2dd4ff",
-    "etype": "E12"
+    "color": "#ffb020",
+    "etype": "E1"
+   },
+   {
+    "startLat": 14.7,
+    "startLng": 42.5,
+    "endLat": 40.7,
+    "endLng": -74.0,
+    "color": "#ffb020",
+    "etype": "E3"
    }
   ],
   "calendar": {
@@ -1472,7 +1242,7 @@
      "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
      "date_label": "12/23",
-     "delta_hours": -76.5,
+     "delta_hours": -86.0,
      "forecast": "0.2%",
      "previous": "-0.3%",
      "impact": "High",
@@ -1484,7 +1254,7 @@
      "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
      "date_label": "12/23",
-     "delta_hours": -76.5,
+     "delta_hours": -86.0,
      "forecast": "0.2%",
      "previous": "0.3%",
      "impact": "High",
@@ -1496,7 +1266,7 @@
      "time_hkt": "2026-12-23 21:30",
      "time_hm": "21:30",
      "date_label": "12/23",
-     "delta_hours": -76.5,
+     "delta_hours": -86.0,
      "forecast": "4.3%",
      "previous": "4.3%",
      "impact": "High",
@@ -1508,7 +1278,7 @@
      "time_hkt": "2026-12-24 11:44",
      "time_hm": "11:44",
      "date_label": "12/24",
-     "delta_hours": -62.3,
+     "delta_hours": -71.8,
      "forecast": "",
      "previous": "",
      "impact": "High",
@@ -1676,26 +1446,13 @@
   "trade_log": [],
   "brief": [
    {
-    "cat": "risk",
-    "txt": "霍爾木茲海峽霍爾木茲/海灣航道封鎖：Iran tạo điều kiện đặc biệt cho tàu Trun",
-    "ifthen": "如果 海峽 48h 內未恢復通行，就 WTI 見 $90 並帶動金銀破位，收緊風險倉",
-    "tags": [
-     "🛢️ 原油 ↑↑",
-     "⛽天然氣 ↑↑",
-     "🚢航運 ↑↑"
-    ],
-    "no": "BRIEF // 01",
-    "color": "#ff4d6d",
-    "tag": "🔴"
-   },
-   {
     "cat": "core",
     "txt": "金 $3,639、金銀比 85.7，油 $80.6",
     "ifthen": "如果 金銀比跌穿長期中位，就 白銀轉強，XAG EA 留意加倉",
     "tags": [
      "🥇金 ↑0.0%"
     ],
-    "no": "BRIEF // 02",
+    "no": "BRIEF // 01",
     "color": "#ffd24a",
     "tag": "🥇"
    },
@@ -1706,61 +1463,37 @@
     "tags": [
      "⚪ 31/100"
     ],
-    "no": "BRIEF // 03",
+    "no": "BRIEF // 02",
     "color": "#9d8cff",
     "tag": "📊"
    },
    {
     "cat": "geo",
-    "txt": "中東 · 伊朗/以色列：以色列军方表示，已在加沙地带打击一名哈马斯高级官员。",
+    "txt": "中東 · 伊朗/以色列：以色列特拉维夫反政府示威骚乱已致123人受伤",
     "ifthen": "如果 72h 內進一步升級，就 油價風險溢價擴大、XAU 加倉；否則溢價通常回吐一半以上",
     "tags": [
      "🛢️ ↑↑",
      "🥇 ↑"
     ],
-    "no": "BRIEF // 04",
+    "no": "BRIEF // 03",
     "color": "#2dd4ff",
     "tag": "🌏"
    }
   ],
   "feed": [
    {
-    "time_hm": "12/25 03:56",
-    "source": "ForexLive",
-    "title": "US stocks close early on Christmas Eve but not without a few gifts for the bulls",
-    "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
+    "time_hm": "12/27 10:01",
+    "source": "新浪7x24",
+    "title": "以色列特拉维夫反政府示威骚乱已致123人受伤",
+    "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfpstm5387376.d.html",
     "theme": "stock",
     "is_event": true
    },
    {
-    "time_hm": "12/26 14:30",
-    "source": "GDELT/baomoi.c",
-    "title": "Iran tạo điều kiện đặc biệt cho tàu Trung Quốc qua Eo biển Hormuz",
-    "url": "https://baomoi.com/iran-tao-dieu-kien-dac-biet-cho-tau-trung-quoc-qua-eo-bien-hormuz-c56853583.epi",
-    "theme": "geo",
-    "is_event": true
-   },
-   {
-    "time_hm": "12/26 23:49",
+    "time_hm": "12/27 11:22",
     "source": "新浪7x24",
-    "title": "沙特称拦截胡塞武装导弹 碎片坠落致2死24伤",
-    "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnvpq6305869.d.html",
-    "theme": "stock",
-    "is_event": true
-   },
-   {
-    "time_hm": "12/27 00:12",
-    "source": "新浪7x24",
-    "title": "俄罗斯在停火结束后对乌克兰发动导弹袭击。",
-    "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnvpq6316251.d.html",
-    "theme": "geo",
-    "is_event": true
-   },
-   {
-    "time_hm": "12/27 01:27",
-    "source": "新浪7x24",
-    "title": "以色列军方表示，已在加沙地带打击一名哈马斯高级官员。",
-    "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnvpx6271623.d.html",
+    "title": "胡塞武装驻德黑兰大使声称，该组织已控制也门塔伊兹省99%的地区。",
+    "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfpwzp0810564.d.html",
     "theme": "stock",
     "is_event": true
    },
@@ -2043,6 +1776,30 @@
     "url": "https://www.cnbc.com/2026/11/19/palo-alto-networks-earnings-applied-compute.html",
     "theme": "stock",
     "is_event": false
+   },
+   {
+    "time_hm": "11/21 05:04",
+    "source": "CNBC Investing",
+    "title": "Gap names new Athleta CEO, says Old Navy turnaround is seeing signs of progress",
+    "url": "https://www.cnbc.com/2026/11/19/gap-gap-q3-2026-earnings.html",
+    "theme": "stock",
+    "is_event": false
+   },
+   {
+    "time_hm": "11/24 04:26",
+    "source": "CNBC Investing",
+    "title": "Investors are missing the bigger picture in CrowdStrike's deal to buy Zscaler",
+    "url": "https://www.cnbc.com/investingclub/2026/11/23/crowdstrikes-zscaler-deal-investors-are-missing-the-bigger-picture.html",
+    "theme": "geo",
+    "is_event": false
+   },
+   {
+    "time_hm": "11/24 22:51",
+    "source": "CNBC Investing",
+    "title": "Best Buy reports comparable sales growth of 6.1%, highest in five years",
+    "url": "https://www.cnbc.com/2026/11/24/best-buy-bby-q3-2027-earnings.html",
+    "theme": "stock",
+    "is_event": false
    }
   ],
   "sources_status": {
@@ -2051,12 +1808,12 @@
    "fred": "FAIL",
    "sina_quotes": "OK · 5 品種（備援）",
    "forexfactory": "OK · 未來24h 0 個 High 事件",
-   "gdelt": "OK · 12 條"
+   "gdelt": "SKIP/FAIL（RSS 補頂）"
   },
   "event_counts": {
-   "E1": 4,
-   "E2": 1,
-   "E3": 4,
+   "E1": 2,
+   "E2": 0,
+   "E3": 2,
    "E4": 0,
    "E5": 0,
    "E6": 0,
@@ -2065,7 +1822,7 @@
    "E9": 0,
    "E10": 0,
    "E11": 0,
-   "E12": 2
+   "E12": 0
   },
   "market_corr": {
    "generated": "2026-09-03 04:39 HKT",
